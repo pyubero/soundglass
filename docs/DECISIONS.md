@@ -328,3 +328,4 @@
 - 2026-11-15 — no ab_glyph glyph test (user's choice): the translations' characters were checked once against Roboto, the icon font and Noto Sans CJK with fontTools; ← and → (already in English texts) come only from the system CJK font (changed 2026-12-19: replaced by » and ⏴ ⏵)
 - 2026-12-19 — egui_kittest (with wgpu) as a dev-dependency, for headless renders of the UI in src/ui_shots.rs (#[ignore], run by hand); kept for later UI checks (user's choice)
 - 2026-12-19 — menu paths in UI text use » and the arrow keys ⏴ ⏵, not ← →: the bundled fonts lack U+2190–2193, which then depend on the system CJK font (user's choice of the plan's option A)
+- 2026-12-19 — accepted risk: heapless 0.8.0 (via flacenc 0.5.1) has RustSec "unsound" warnings fixed only in ≥ 0.9.4, which flacenc doesn't accept; kept until flacenc updates, not ignored in an audit.toml so the fix shows — cargo audit treats them as warnings, and soundglass doesn't call heapless directly

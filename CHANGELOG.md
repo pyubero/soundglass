@@ -26,6 +26,7 @@ versions follow [Semantic Versioning](https://semver.org/).
   Info, Keyboard Shortcuts and AI Models start at the same place in every section.
 - Arrows in a few messages and in the Keyboard Shortcuts hint showed as empty boxes when the system
   had no CJK font: menu paths now read "Local AI » Find Beats", and the arrow keys show as ⏴ ⏵.
+- serde_json updated for three security advisories (RUSTSEC-2026-0649, 0650, 0659).
 
 ## [1.0.0] - 2026-11-15
 

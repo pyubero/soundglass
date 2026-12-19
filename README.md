@@ -181,7 +181,7 @@ Documents:
 2. Add a `<release version="…" date="…"/>` line at the top of `soundglass.metainfo.xml`'s releases.
 3. Add a `## [X.Y.Z] - YYYY-MM-DD` section at the top of `CHANGELOG.md` (and its link at the end):
    it becomes the release page's notes.
-4. Commit.
+4. Run `cargo audit` (the workflow fails on any vulnerability), then commit.
 5. Tag it `vX.Y.Z` (the same version) and push the tag: the workflow checks that the tag matches
    `Cargo.toml`, the metainfo and the changelog, runs the tests and `cargo audit`, builds both
    packages and publishes the release with the changelog section as its notes.
