@@ -360,8 +360,8 @@ Silence	Silêncio
 Silent pieces are left out, so nothing is made up there	Os trechos silenciosos ficam de fora, por isso nada é inventado aí
 Skip quieter than	Ignorar abaixo de
 Small: about 6 MB for a 4-minute stem	Pequeno: cerca de 6 MB por faixa separada de 4 minutos
-Space, ←, →, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Espaço, ←, →, Page Up, Page Down, L (Repetir seleção), Esc e Enter são fixos.
-Space, ←, →, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Espaço, ←, →, Page Up, Page Down, L, Esc, Enter e Ctrl+C/X/V
+Space, ⏴, ⏵, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Espaço, ⏴, ⏵, Page Up, Page Down, L (Repetir seleção), Esc e Enter são fixos.
+Space, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Espaço, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter e Ctrl+C/X/V
 Spectrogram	Espectrograma
 Spectrogram settings	Definições do espectrograma
 Spectrogram — {name}	Espectrograma — {name}
@@ -468,7 +468,7 @@ Zoom in (scroll; right-drag to move along)	Ampliar (deslizar; arrastar com o bot
 Zoom out	Reduzir
 a GPU library was missing from the download	faltava uma biblioteca de GPU na transferência
 add an AcoustID key in Settings	adicione uma chave do AcoustID nas Definições
-after Local AI → Find Beats	depois de IA local → Encontrar batidas
+after Local AI » Find Beats	depois de IA local » Encontrar batidas
 after loading	depois de carregar
 all {n} tracks in this folder	todas as {n} faixas desta pasta
 already normal	já está normal
@@ -476,14 +476,14 @@ another AI tool is running	outra ferramenta de IA está a funcionar
 as it is	como está
 can't make a folder next to the track ({e})	não é possível criar uma pasta junto à faixa ({e})
 can't save a copy next to the original ({e})	não é possível guardar uma cópia junto ao original ({e})
-choose at least one stem to write (AI Models → Settings)	escolha pelo menos uma faixa para escrever (Modelos de IA → Definições)
+choose at least one stem to write (AI Models » Settings)	escolha pelo menos uma faixa para escrever (Modelos de IA » Definições)
 close the tag editor first	feche primeiro o editor de etiquetas
 hop {hop} for this length	passo {hop} para esta duração
 line {line}: {key}="{v}": invalid value	linha {line}: {key}="{v}": valor inválido
 measuring…	a medir…
 mode="{other}": invalid value	mode="{other}": valor inválido
-needs a model: Local AI → AI Models…	precisa de um modelo: IA local → Modelos de IA…
-needs the AI runtime: Local AI → Download AI Runtime…	precisa do motor de IA: IA local → Transferir motor de IA…
+needs a model: Local AI » AI Models…	precisa de um modelo: IA local » Modelos de IA…
+needs the AI runtime: Local AI » Download AI Runtime…	precisa do motor de IA: IA local » Transferir motor de IA…
 new image	imagem nova
 no audio track	nenhuma faixa de áudio
 no channels	sem canais
@@ -546,6 +546,6 @@ writing the tags would change the audio, so nothing was written	escrever as etiq
 {task} (selection)	{task} (seleção)
 {what} installed.	{what} instalado.
 {what}: the download stopped.	{what}: a transferência parou.
-→ {n}	→ {n}
+» {n}	» {n}
 −14 streaming, −23 TV	−14 streaming, −23 TV
 −60 silence, −40 hiss	−60 silêncio, −40 sopro

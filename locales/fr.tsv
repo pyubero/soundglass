@@ -360,8 +360,8 @@ Silence	Silence
 Silent pieces are left out, so nothing is made up there	Les passages silencieux sont omis, rien n'y est donc inventé
 Skip quieter than	Ignorer en dessous de
 Small: about 6 MB for a 4-minute stem	Petit : environ 6 Mo pour une piste séparée de 4 minutes
-Space, ←, →, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Espace, ←, →, Page préc., Page suiv., L (Boucler la sélection), Échap et Entrée sont fixes.
-Space, ←, →, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Espace, ←, →, Page préc., Page suiv., L, Échap, Entrée et Ctrl+C/X/V
+Space, ⏴, ⏵, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Espace, ⏴, ⏵, Page préc., Page suiv., L (Boucler la sélection), Échap et Entrée sont fixes.
+Space, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Espace, ⏴, ⏵, Page préc., Page suiv., L, Échap, Entrée et Ctrl+C/X/V
 Spectrogram	Spectrogramme
 Spectrogram settings	Paramètres du spectrogramme
 Spectrogram — {name}	Spectrogramme — {name}
@@ -468,7 +468,7 @@ Zoom in (scroll; right-drag to move along)	Zoom avant (défilement ; glisser ave
 Zoom out	Zoom arrière
 a GPU library was missing from the download	une bibliothèque GPU manquait dans le téléchargement
 add an AcoustID key in Settings	ajoutez une clé AcoustID dans les Paramètres
-after Local AI → Find Beats	après IA locale → Trouver les temps
+after Local AI » Find Beats	après IA locale » Trouver les temps
 after loading	après chargement
 all {n} tracks in this folder	les {n} pistes de ce dossier
 already normal	déjà normal
@@ -476,14 +476,14 @@ another AI tool is running	un autre outil d'IA est en cours
 as it is	telle quelle
 can't make a folder next to the track ({e})	impossible de créer un dossier à côté de la piste ({e})
 can't save a copy next to the original ({e})	impossible d'enregistrer une copie à côté de l'original ({e})
-choose at least one stem to write (AI Models → Settings)	choisissez au moins une piste à écrire (Modèles d'IA → Paramètres)
+choose at least one stem to write (AI Models » Settings)	choisissez au moins une piste à écrire (Modèles d'IA » Paramètres)
 close the tag editor first	fermez d'abord l'éditeur de tags
 hop {hop} for this length	pas de {hop} pour cette durée
 line {line}: {key}="{v}": invalid value	ligne {line} : {key}="{v}" : valeur non valide
 measuring…	mesure…
 mode="{other}": invalid value	mode="{other}" : valeur non valide
-needs a model: Local AI → AI Models…	nécessite un modèle : IA locale → Modèles d'IA…
-needs the AI runtime: Local AI → Download AI Runtime…	nécessite le moteur d'IA : IA locale → Télécharger le moteur d'IA…
+needs a model: Local AI » AI Models…	nécessite un modèle : IA locale » Modèles d'IA…
+needs the AI runtime: Local AI » Download AI Runtime…	nécessite le moteur d'IA : IA locale » Télécharger le moteur d'IA…
 new image	nouvelle image
 no audio track	aucune piste audio
 no channels	aucun canal
@@ -546,6 +546,6 @@ writing the tags would change the audio, so nothing was written	écrire les tags
 {task} (selection)	{task} (sélection)
 {what} installed.	{what} installé.
 {what}: the download stopped.	{what} : le téléchargement s'est arrêté.
-→ {n}	→ {n}
+» {n}	» {n}
 −14 streaming, −23 TV	−14 streaming, −23 TV
 −60 silence, −40 hiss	−60 silence, −40 souffle

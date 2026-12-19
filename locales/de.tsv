@@ -360,8 +360,8 @@ Silence	Stille
 Silent pieces are left out, so nothing is made up there	Stille Stellen werden ausgelassen, dort wird also nichts erfunden
 Skip quieter than	Leiser als dies überspringen
 Small: about 6 MB for a 4-minute stem	Klein: etwa 6 MB für eine 4-minütige Spur
-Space, ←, →, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Leertaste, ←, →, Bild auf, Bild ab, L (Auswahl wiederholen), Esc und Eingabe sind fest.
-Space, ←, →, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Leertaste, ←, →, Bild auf, Bild ab, L, Esc, Eingabe und Strg+C/X/V
+Space, ⏴, ⏵, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Leertaste, ⏴, ⏵, Bild auf, Bild ab, L (Auswahl wiederholen), Esc und Eingabe sind fest.
+Space, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Leertaste, ⏴, ⏵, Bild auf, Bild ab, L, Esc, Eingabe und Strg+C/X/V
 Spectrogram	Spektrogramm
 Spectrogram settings	Spektrogramm-Einstellungen
 Spectrogram — {name}	Spektrogramm — {name}
@@ -468,7 +468,7 @@ Zoom in (scroll; right-drag to move along)	Vergrößern (Scrollen; Ziehen mit re
 Zoom out	Verkleinern
 a GPU library was missing from the download	im Download fehlte eine GPU-Bibliothek
 add an AcoustID key in Settings	füge in den Einstellungen einen AcoustID-Schlüssel hinzu
-after Local AI → Find Beats	nach Lokale KI → Schläge finden
+after Local AI » Find Beats	nach Lokale KI » Schläge finden
 after loading	nach dem Laden
 all {n} tracks in this folder	alle {n} Titel in diesem Ordner
 already normal	schon normal
@@ -476,14 +476,14 @@ another AI tool is running	ein anderes KI-Werkzeug läuft
 as it is	unverändert
 can't make a folder next to the track ({e})	neben dem Titel kann kein Ordner angelegt werden ({e})
 can't save a copy next to the original ({e})	neben dem Original kann keine Kopie gespeichert werden ({e})
-choose at least one stem to write (AI Models → Settings)	wähle mindestens eine Spur zum Schreiben (KI-Modelle → Einstellungen)
+choose at least one stem to write (AI Models » Settings)	wähle mindestens eine Spur zum Schreiben (KI-Modelle » Einstellungen)
 close the tag editor first	schließe zuerst den Tag-Editor
 hop {hop} for this length	Schrittweite {hop} für diese Länge
 line {line}: {key}="{v}": invalid value	Zeile {line}: {key}="{v}": ungültiger Wert
 measuring…	wird gemessen…
 mode="{other}": invalid value	mode="{other}": ungültiger Wert
-needs a model: Local AI → AI Models…	braucht ein Modell: Lokale KI → KI-Modelle…
-needs the AI runtime: Local AI → Download AI Runtime…	braucht die KI-Laufzeit: Lokale KI → KI-Laufzeit herunterladen…
+needs a model: Local AI » AI Models…	braucht ein Modell: Lokale KI » KI-Modelle…
+needs the AI runtime: Local AI » Download AI Runtime…	braucht die KI-Laufzeit: Lokale KI » KI-Laufzeit herunterladen…
 new image	neues Bild
 no audio track	keine Audiospur
 no channels	keine Kanäle
@@ -546,6 +546,6 @@ writing the tags would change the audio, so nothing was written	das Schreiben de
 {task} (selection)	{task} (Auswahl)
 {what} installed.	{what} installiert.
 {what}: the download stopped.	{what}: Der Download wurde abgebrochen.
-→ {n}	→ {n}
+» {n}	» {n}
 −14 streaming, −23 TV	−14 Streaming, −23 Fernsehen
 −60 silence, −40 hiss	−60 Stille, −40 Rauschen

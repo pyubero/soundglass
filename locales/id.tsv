@@ -360,8 +360,8 @@ Silence	Hening
 Silent pieces are left out, so nothing is made up there	Bagian hening dilewati, jadi tidak ada yang dikarang di sana
 Skip quieter than	Lewati yang lebih pelan dari
 Small: about 6 MB for a 4-minute stem	Kecil: sekitar 6 MB untuk stem 4 menit
-Space, ←, →, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Spasi, ←, →, Page Up, Page Down, L (Ulangi pilihan), Esc, dan Enter tetap.
-Space, ←, →, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Spasi, ←, →, Page Up, Page Down, L, Esc, Enter, dan Ctrl+C/X/V
+Space, ⏴, ⏵, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Spasi, ⏴, ⏵, Page Up, Page Down, L (Ulangi pilihan), Esc, dan Enter tetap.
+Space, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Spasi, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter, dan Ctrl+C/X/V
 Spectrogram	Spektrogram
 Spectrogram settings	Pengaturan spektrogram
 Spectrogram — {name}	Spektrogram — {name}
@@ -468,7 +468,7 @@ Zoom in (scroll; right-drag to move along)	Perbesar (gulir; seret kanan untuk be
 Zoom out	Perkecil
 a GPU library was missing from the download	sebuah pustaka GPU tidak ada dalam unduhan
 add an AcoustID key in Settings	tambahkan kunci AcoustID di Pengaturan
-after Local AI → Find Beats	setelah AI Lokal → Temukan Ketukan
+after Local AI » Find Beats	setelah AI Lokal » Temukan Ketukan
 after loading	setelah dimuat
 all {n} tracks in this folder	semua {n} trek di folder ini
 already normal	sudah normal
@@ -476,14 +476,14 @@ another AI tool is running	alat AI lain sedang berjalan
 as it is	apa adanya
 can't make a folder next to the track ({e})	tidak dapat membuat folder di samping trek ({e})
 can't save a copy next to the original ({e})	tidak dapat menyimpan salinan di samping file asli ({e})
-choose at least one stem to write (AI Models → Settings)	pilih setidaknya satu stem untuk ditulis (Model AI → Pengaturan)
+choose at least one stem to write (AI Models » Settings)	pilih setidaknya satu stem untuk ditulis (Model AI » Pengaturan)
 close the tag editor first	tutup editor tag dulu
 hop {hop} for this length	hop {hop} untuk panjang ini
 line {line}: {key}="{v}": invalid value	baris {line}: {key}="{v}": nilai tidak valid
 measuring…	mengukur…
 mode="{other}": invalid value	mode="{other}": nilai tidak valid
-needs a model: Local AI → AI Models…	perlu model: AI Lokal → Model AI…
-needs the AI runtime: Local AI → Download AI Runtime…	perlu runtime AI: AI Lokal → Unduh Runtime AI…
+needs a model: Local AI » AI Models…	perlu model: AI Lokal » Model AI…
+needs the AI runtime: Local AI » Download AI Runtime…	perlu runtime AI: AI Lokal » Unduh Runtime AI…
 new image	gambar baru
 no audio track	tidak ada trek audio
 no channels	tidak ada kanal
@@ -546,6 +546,6 @@ writing the tags would change the audio, so nothing was written	menulis tag akan
 {task} (selection)	{task} (pilihan)
 {what} installed.	{what} terpasang.
 {what}: the download stopped.	{what}: unduhan berhenti.
-→ {n}	→ {n}
+» {n}	» {n}
 −14 streaming, −23 TV	−14 streaming, −23 TV
 −60 silence, −40 hiss	−60 hening, −40 desis

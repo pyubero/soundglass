@@ -360,8 +360,8 @@ Silence	Тиша
 Silent pieces are left out, so nothing is made up there	Тихі місця пропускаються, тож там нічого не вигадується
 Skip quieter than	Пропускати тихіше
 Small: about 6 MB for a 4-minute stem	Малий: близько 6 МБ на 4-хвилинну доріжку
-Space, ←, →, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Пробіл, ←, →, Page Up, Page Down, L (Повтор виділення), Esc і Enter закріплені.
-Space, ←, →, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Пробіл, ←, →, Page Up, Page Down, L, Esc, Enter і Ctrl+C/X/V
+Space, ⏴, ⏵, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Пробіл, ⏴, ⏵, Page Up, Page Down, L (Повтор виділення), Esc і Enter закріплені.
+Space, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Пробіл, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter і Ctrl+C/X/V
 Spectrogram	Спектрограма
 Spectrogram settings	Налаштування спектрограми
 Spectrogram — {name}	Спектрограма — {name}
@@ -468,7 +468,7 @@ Zoom in (scroll; right-drag to move along)	Наблизити (прокручу�
 Zoom out	Віддалити
 a GPU library was missing from the download	у завантаженні бракувало бібліотеки GPU
 add an AcoustID key in Settings	додайте ключ AcoustID у Налаштуваннях
-after Local AI → Find Beats	після Локальний ШІ → Знайти долі
+after Local AI » Find Beats	після Локальний ШІ » Знайти долі
 after loading	після завантаження
 all {n} tracks in this folder	усі треки в цій теці ({n})
 already normal	уже звичайна
@@ -476,14 +476,14 @@ another AI tool is running	працює інший інструмент ШІ
 as it is	як є
 can't make a folder next to the track ({e})	не вдається створити теку поруч із треком ({e})
 can't save a copy next to the original ({e})	не вдається зберегти копію поруч з оригіналом ({e})
-choose at least one stem to write (AI Models → Settings)	виберіть хоча б одну доріжку для запису (Моделі ШІ → Налаштування)
+choose at least one stem to write (AI Models » Settings)	виберіть хоча б одну доріжку для запису (Моделі ШІ » Налаштування)
 close the tag editor first	спершу закрийте редактор тегів
 hop {hop} for this length	крок {hop} для такої довжини
 line {line}: {key}="{v}": invalid value	рядок {line}: {key}="{v}": неприпустиме значення
 measuring…	вимірювання…
 mode="{other}": invalid value	mode="{other}": неприпустиме значення
-needs a model: Local AI → AI Models…	потрібна модель: Локальний ШІ → Моделі ШІ…
-needs the AI runtime: Local AI → Download AI Runtime…	потрібне середовище ШІ: Локальний ШІ → Завантажити середовище ШІ…
+needs a model: Local AI » AI Models…	потрібна модель: Локальний ШІ » Моделі ШІ…
+needs the AI runtime: Local AI » Download AI Runtime…	потрібне середовище ШІ: Локальний ШІ » Завантажити середовище ШІ…
 new image	нове зображення
 no audio track	немає звукової доріжки
 no channels	немає каналів
@@ -546,6 +546,6 @@ writing the tags would change the audio, so nothing was written	запис те�
 {task} (selection)	{task} (виділення)
 {what} installed.	Встановлено: {what}.
 {what}: the download stopped.	{what}: завантаження зупинено.
-→ {n}	→ {n}
+» {n}	» {n}
 −14 streaming, −23 TV	−14 стримінг, −23 ТБ
 −60 silence, −40 hiss	−60 тиша, −40 шипіння

@@ -360,8 +360,8 @@ Silence	Stillhet
 Silent pieces are left out, so nothing is made up there	Stille partier utelates, så ingenting blir funnet på der
 Skip quieter than	Hopp over hvis svakere enn
 Small: about 6 MB for a 4-minute stem	Liten: omtrent 6 MB for et 4 minutter langt delspor
-Space, ←, →, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Mellomrom, ←, →, Page Up, Page Down, L (Gjenta markering), Esc og Enter er faste.
-Space, ←, →, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Mellomrom, ←, →, Page Up, Page Down, L, Esc, Enter og Ctrl+C/X/V
+Space, ⏴, ⏵, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Mellomrom, ⏴, ⏵, Page Up, Page Down, L (Gjenta markering), Esc og Enter er faste.
+Space, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Mellomrom, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter og Ctrl+C/X/V
 Spectrogram	Spektrogram
 Spectrogram settings	Spektrograminnstillinger
 Spectrogram — {name}	Spektrogram — {name}
@@ -468,7 +468,7 @@ Zoom in (scroll; right-drag to move along)	Zoom inn (rull; høyredra for å flyt
 Zoom out	Zoom ut
 a GPU library was missing from the download	et GPU-bibliotek manglet i nedlastingen
 add an AcoustID key in Settings	legg til en AcoustID-nøkkel i Innstillinger
-after Local AI → Find Beats	etter Lokal KI → Finn slag
+after Local AI » Find Beats	etter Lokal KI » Finn slag
 after loading	etter innlasting
 all {n} tracks in this folder	alle {n} spor i denne mappen
 already normal	allerede normal
@@ -476,14 +476,14 @@ another AI tool is running	et annet KI-verktøy kjører
 as it is	som det er
 can't make a folder next to the track ({e})	kan ikke lage en mappe ved siden av sporet ({e})
 can't save a copy next to the original ({e})	kan ikke lagre en kopi ved siden av originalen ({e})
-choose at least one stem to write (AI Models → Settings)	velg minst ett delspor å skrive (KI-modeller → Innstillinger)
+choose at least one stem to write (AI Models » Settings)	velg minst ett delspor å skrive (KI-modeller » Innstillinger)
 close the tag editor first	lukk taggredigereren først
 hop {hop} for this length	hopp {hop} for denne lengden
 line {line}: {key}="{v}": invalid value	linje {line}: {key}="{v}": ugyldig verdi
 measuring…	måler…
 mode="{other}": invalid value	mode="{other}": ugyldig verdi
-needs a model: Local AI → AI Models…	trenger en modell: Lokal KI → KI-modeller…
-needs the AI runtime: Local AI → Download AI Runtime…	trenger KI-kjøremiljøet: Lokal KI → Last ned KI-kjøremiljø…
+needs a model: Local AI » AI Models…	trenger en modell: Lokal KI » KI-modeller…
+needs the AI runtime: Local AI » Download AI Runtime…	trenger KI-kjøremiljøet: Lokal KI » Last ned KI-kjøremiljø…
 new image	nytt bilde
 no audio track	ikke noe lydspor
 no channels	ingen kanaler
@@ -546,6 +546,6 @@ writing the tags would change the audio, so nothing was written	å skrive taggen
 {task} (selection)	{task} (markering)
 {what} installed.	{what} installert.
 {what}: the download stopped.	{what}: nedlastingen stoppet.
-→ {n}	→ {n}
+» {n}	» {n}
 −14 streaming, −23 TV	−14 strømming, −23 TV
 −60 silence, −40 hiss	−60 stillhet, −40 sus

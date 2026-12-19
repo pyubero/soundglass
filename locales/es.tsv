@@ -360,8 +360,8 @@ Silence	Silencio
 Silent pieces are left out, so nothing is made up there	Los trozos en silencio se omiten, así que ahí no se inventa nada
 Skip quieter than	Omitir lo más suave que
 Small: about 6 MB for a 4-minute stem	Pequeño: unos 6 MB por pista separada de 4 minutos
-Space, ←, →, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Espacio, ←, →, Re Pág, Av Pág, L (Repetir selección), Esc e Intro son fijas.
-Space, ←, →, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Espacio, ←, →, Re Pág, Av Pág, L, Esc, Intro y Ctrl+C/X/V
+Space, ⏴, ⏵, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Espacio, ⏴, ⏵, Re Pág, Av Pág, L (Repetir selección), Esc e Intro son fijas.
+Space, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Espacio, ⏴, ⏵, Re Pág, Av Pág, L, Esc, Intro y Ctrl+C/X/V
 Spectrogram	Espectrograma
 Spectrogram settings	Ajustes del espectrograma
 Spectrogram — {name}	Espectrograma — {name}
@@ -468,7 +468,7 @@ Zoom in (scroll; right-drag to move along)	Ampliar (desplazar; arrastrar con el 
 Zoom out	Reducir
 a GPU library was missing from the download	faltaba una biblioteca de GPU en la descarga
 add an AcoustID key in Settings	añade una clave de AcoustID en Ajustes
-after Local AI → Find Beats	tras IA local → Buscar pulsos
+after Local AI » Find Beats	tras IA local » Buscar pulsos
 after loading	tras cargar
 all {n} tracks in this folder	las {n} pistas de esta carpeta
 already normal	ya es normal
@@ -476,14 +476,14 @@ another AI tool is running	hay otra herramienta de IA en marcha
 as it is	tal cual
 can't make a folder next to the track ({e})	no se puede crear una carpeta junto a la pista ({e})
 can't save a copy next to the original ({e})	no se puede guardar una copia junto al original ({e})
-choose at least one stem to write (AI Models → Settings)	elige al menos una pista para escribir (Modelos de IA → Ajustes)
+choose at least one stem to write (AI Models » Settings)	elige al menos una pista para escribir (Modelos de IA » Ajustes)
 close the tag editor first	cierra primero el editor de etiquetas
 hop {hop} for this length	salto {hop} para esta duración
 line {line}: {key}="{v}": invalid value	línea {line}: {key}="{v}": valor no válido
 measuring…	midiendo…
 mode="{other}": invalid value	mode="{other}": valor no válido
-needs a model: Local AI → AI Models…	necesita un modelo: IA local → Modelos de IA…
-needs the AI runtime: Local AI → Download AI Runtime…	necesita el motor de IA: IA local → Descargar motor de IA…
+needs a model: Local AI » AI Models…	necesita un modelo: IA local » Modelos de IA…
+needs the AI runtime: Local AI » Download AI Runtime…	necesita el motor de IA: IA local » Descargar motor de IA…
 new image	imagen nueva
 no audio track	no hay pista de audio
 no channels	sin canales
@@ -546,6 +546,6 @@ writing the tags would change the audio, so nothing was written	escribir las eti
 {task} (selection)	{task} (selección)
 {what} installed.	{what} instalado.
 {what}: the download stopped.	{what}: la descarga se detuvo.
-→ {n}	→ {n}
+» {n}	» {n}
 −14 streaming, −23 TV	−14 streaming, −23 TV
 −60 silence, −40 hiss	−60 silencio, −40 siseo

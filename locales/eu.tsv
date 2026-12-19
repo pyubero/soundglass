@@ -360,8 +360,8 @@ Silence	Isilunea
 Silent pieces are left out, so nothing is made up there	Zati isilak kanpoan uzten dira, beraz ez da ezer asmatzen han
 Skip quieter than	Saltatu hau baino ahulagoa
 Small: about 6 MB for a 4-minute stem	Txikia: 6 MB inguru 4 minutuko pista bereizi bakoitzeko
-Space, ←, →, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Zuriunea, ←, →, Page Up, Page Down, L (Errepikatu hautapena), Esc eta Sartu finkoak dira.
-Space, ←, →, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Zuriunea, ←, →, Page Up, Page Down, L, Esc, Sartu eta Ctrl+C/X/V
+Space, ⏴, ⏵, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Zuriunea, ⏴, ⏵, Page Up, Page Down, L (Errepikatu hautapena), Esc eta Sartu finkoak dira.
+Space, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Zuriunea, ⏴, ⏵, Page Up, Page Down, L, Esc, Sartu eta Ctrl+C/X/V
 Spectrogram	Espektrograma
 Spectrogram settings	Espektrogramaren ezarpenak
 Spectrogram — {name}	Espektrograma — {name}
@@ -468,7 +468,7 @@ Zoom in (scroll; right-drag to move along)	Handiagotu (korritu; eskuineko botoia
 Zoom out	Txikiagotu
 a GPU library was missing from the download	GPU liburutegi bat falta zen deskargan
 add an AcoustID key in Settings	gehitu AcoustID gako bat Ezarpenetan
-after Local AI → Find Beats	AA lokala → Bilatu taupadak ondoren
+after Local AI » Find Beats	AA lokala » Bilatu taupadak ondoren
 after loading	kargatu ondoren
 all {n} tracks in this folder	karpeta honetako {n} pista guztiak
 already normal	dagoeneko normala
@@ -476,14 +476,14 @@ another AI tool is running	beste AA tresna bat exekutatzen ari da
 as it is	dagoen bezala
 can't make a folder next to the track ({e})	ezin da karpetarik sortu pistaren ondoan ({e})
 can't save a copy next to the original ({e})	ezin da kopiarik gorde jatorrizkoaren ondoan ({e})
-choose at least one stem to write (AI Models → Settings)	aukeratu idazteko pista bat gutxienez (AA ereduak → Ezarpenak)
+choose at least one stem to write (AI Models » Settings)	aukeratu idazteko pista bat gutxienez (AA ereduak » Ezarpenak)
 close the tag editor first	itxi lehenik etiketa-editorea
 hop {hop} for this length	{hop} jauzia iraupen honetarako
 line {line}: {key}="{v}": invalid value	{line}. lerroa: {key}="{v}": balio baliogabea
 measuring…	neurtzen…
 mode="{other}": invalid value	mode="{other}": balio baliogabea
-needs a model: Local AI → AI Models…	eredu bat behar du: AA lokala → AA ereduak…
-needs the AI runtime: Local AI → Download AI Runtime…	AA exekuzio-ingurunea behar du: AA lokala → Deskargatu AA exekuzio-ingurunea…
+needs a model: Local AI » AI Models…	eredu bat behar du: AA lokala » AA ereduak…
+needs the AI runtime: Local AI » Download AI Runtime…	AA exekuzio-ingurunea behar du: AA lokala » Deskargatu AA exekuzio-ingurunea…
 new image	irudi berria
 no audio track	ez dago audio-pistarik
 no channels	kanalik ez
@@ -546,6 +546,6 @@ writing the tags would change the audio, so nothing was written	etiketak idaztea
 {task} (selection)	{task} (hautapena)
 {what} installed.	{what} instalatuta.
 {what}: the download stopped.	{what}: deskarga gelditu da.
-→ {n}	→ {n}
+» {n}	» {n}
 −14 streaming, −23 TV	−14 streaming, −23 telebista
 −60 silence, −40 hiss	−60 isilunea, −40 txistua

@@ -360,8 +360,8 @@ Silence	무음
 Silent pieces are left out, so nothing is made up there	무음 구간은 빼므로 그곳에 아무것도 지어내지 않습니다
 Skip quieter than	이보다 작으면 건너뛰기
 Small: about 6 MB for a 4-minute stem	작게: 4분 스템 하나에 약 6 MB
-Space, ←, →, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Space, ←, →, Page Up, Page Down, L (선택 영역 반복), Esc, Enter는 고정입니다.
-Space, ←, →, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Space, ←, →, Page Up, Page Down, L, Esc, Enter, Ctrl+C/X/V
+Space, ⏴, ⏵, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Space, ⏴, ⏵, Page Up, Page Down, L (선택 영역 반복), Esc, Enter는 고정입니다.
+Space, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Space, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter, Ctrl+C/X/V
 Spectrogram	스펙트로그램
 Spectrogram settings	스펙트로그램 설정
 Spectrogram — {name}	스펙트로그램 — {name}
@@ -468,7 +468,7 @@ Zoom in (scroll; right-drag to move along)	확대 (스크롤, 오른쪽 드래�
 Zoom out	축소
 a GPU library was missing from the download	다운로드에 GPU 라이브러리가 빠져 있습니다
 add an AcoustID key in Settings	설정에서 AcoustID 키를 추가하세요
-after Local AI → Find Beats	로컬 AI → 비트 찾기 후
+after Local AI » Find Beats	로컬 AI » 비트 찾기 후
 after loading	불러온 후
 all {n} tracks in this folder	이 폴더의 트랙 {n}개 전체
 already normal	이미 보통입니다
@@ -476,14 +476,14 @@ another AI tool is running	다른 AI 도구가 실행 중입니다
 as it is	그대로
 can't make a folder next to the track ({e})	트랙 옆에 폴더를 만들 수 없습니다 ({e})
 can't save a copy next to the original ({e})	원본 옆에 사본을 저장할 수 없습니다 ({e})
-choose at least one stem to write (AI Models → Settings)	쓸 스템을 하나 이상 고르세요 (AI 모델 → 설정)
+choose at least one stem to write (AI Models » Settings)	쓸 스템을 하나 이상 고르세요 (AI 모델 » 설정)
 close the tag editor first	먼저 태그 편집기를 닫으세요
 hop {hop} for this length	이 길이에서는 홉 {hop}
 line {line}: {key}="{v}": invalid value	{line}행: {key}="{v}": 잘못된 값
 measuring…	측정 중…
 mode="{other}": invalid value	mode="{other}": 잘못된 값
-needs a model: Local AI → AI Models…	모델이 필요합니다: 로컬 AI → AI 모델…
-needs the AI runtime: Local AI → Download AI Runtime…	AI 런타임이 필요합니다: 로컬 AI → AI 런타임 다운로드…
+needs a model: Local AI » AI Models…	모델이 필요합니다: 로컬 AI » AI 모델…
+needs the AI runtime: Local AI » Download AI Runtime…	AI 런타임이 필요합니다: 로컬 AI » AI 런타임 다운로드…
 new image	새 이미지
 no audio track	오디오 트랙 없음
 no channels	채널 없음
@@ -546,6 +546,6 @@ writing the tags would change the audio, so nothing was written	태그를 쓰면
 {task} (selection)	{task} (선택 영역)
 {what} installed.	{what} 설치됨.
 {what}: the download stopped.	{what}: 다운로드가 중지되었습니다.
-→ {n}	→ {n}
+» {n}	» {n}
 −14 streaming, −23 TV	−14 스트리밍, −23 TV
 −60 silence, −40 hiss	−60 무음, −40 히스 잡음

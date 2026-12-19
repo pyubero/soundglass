@@ -360,8 +360,8 @@ Silence	静音
 Silent pieces are left out, so nothing is made up there	静音片段会被略过，所以那里不会凭空生成内容
 Skip quieter than	跳过低于此音量的
 Small: about 6 MB for a 4-minute stem	小：4 分钟的音轨约 6 MB
-Space, ←, →, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	空格、←、→、Page Up、Page Down、L（循环选区）、Esc 和 Enter 是固定的。
-Space, ←, →, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	空格、←、→、Page Up、Page Down、L、Esc、Enter 和 Ctrl+C/X/V
+Space, ⏴, ⏵, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	空格、⏴、⏵、Page Up、Page Down、L（循环选区）、Esc 和 Enter 是固定的。
+Space, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	空格、⏴、⏵、Page Up、Page Down、L、Esc、Enter 和 Ctrl+C/X/V
 Spectrogram	频谱图
 Spectrogram settings	频谱图设置
 Spectrogram — {name}	频谱图 — {name}
@@ -468,7 +468,7 @@ Zoom in (scroll; right-drag to move along)	放大（滚动；右键拖动移动�
 Zoom out	缩小
 a GPU library was missing from the download	下载中缺少一个 GPU 库
 add an AcoustID key in Settings	请在设置中添加 AcoustID 密钥
-after Local AI → Find Beats	在“本地 AI → 查找节拍”之后
+after Local AI » Find Beats	在“本地 AI » 查找节拍”之后
 after loading	加载后
 all {n} tracks in this folder	此文件夹中的全部 {n} 首曲目
 already normal	已是正常
@@ -476,14 +476,14 @@ another AI tool is running	另一个 AI 工具正在运行
 as it is	保持不变
 can't make a folder next to the track ({e})	无法在曲目旁创建文件夹 ({e})
 can't save a copy next to the original ({e})	无法在原文件旁保存副本 ({e})
-choose at least one stem to write (AI Models → Settings)	请至少选择一个要写入的音轨（AI 模型 → 设置）
+choose at least one stem to write (AI Models » Settings)	请至少选择一个要写入的音轨（AI 模型 » 设置）
 close the tag editor first	请先关闭标签编辑器
 hop {hop} for this length	此长度的跳步为 {hop}
 line {line}: {key}="{v}": invalid value	第 {line} 行: {key}="{v}": 无效值
 measuring…	测量中…
 mode="{other}": invalid value	mode="{other}": 无效值
-needs a model: Local AI → AI Models…	需要模型：本地 AI → AI 模型…
-needs the AI runtime: Local AI → Download AI Runtime…	需要 AI 运行时：本地 AI → 下载 AI 运行时…
+needs a model: Local AI » AI Models…	需要模型：本地 AI » AI 模型…
+needs the AI runtime: Local AI » Download AI Runtime…	需要 AI 运行时：本地 AI » 下载 AI 运行时…
 new image	新图片
 no audio track	没有音轨
 no channels	没有声道
@@ -546,6 +546,6 @@ writing the tags would change the audio, so nothing was written	写入标签会�
 {task} (selection)	{task}（选区）
 {what} installed.	已安装 {what}。
 {what}: the download stopped.	{what}：下载已停止。
-→ {n}	→ {n}
+» {n}	» {n}
 −14 streaming, −23 TV	−14 流媒体，−23 电视
 −60 silence, −40 hiss	−60 静音，−40 嘶声

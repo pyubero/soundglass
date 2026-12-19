@@ -204,9 +204,9 @@ impl Ai {
     /// Whether `task` can run now: the runtime and a model for it installed.
     pub fn ready(task: Task, s: &AiSettings) -> Result<&'static Known, &'static str> {
         if !runtime_installed() {
-            return Err(tr("needs the AI runtime: Local AI → Download AI Runtime…"));
+            return Err(tr("needs the AI runtime: Local AI » Download AI Runtime…"));
         }
-        choose(s.models.get(&task), task, &installed()).ok_or(tr("needs a model: Local AI → AI Models…"))
+        choose(s.models.get(&task), task, &installed()).ok_or(tr("needs a model: Local AI » AI Models…"))
     }
 
     /// Transcribe Speech's result: the text to read or select, Copy, and Save as Text….
@@ -380,6 +380,9 @@ impl Ai {
             ui.radio_value(&mut s.lossless, true, tr("FLAC (lossless)")).on_hover_text(tr("About 50 MB for a 4-minute stem, for further editing"));
         });
         let installed = installed();
+        // One width for each catalog column over every task, so the Download buttons line up.
+        let label_width = crate::widest(ui, CATALOG.iter().map(|k| tr(k.label)));
+        let mb_width = crate::widest(ui, CATALOG.iter().map(|k| format!("{} MB", k.mb)));
         egui::ScrollArea::vertical().max_height(520.0).show(ui, |ui| {
             for task in Task::ALL {
                 ui.add_space(8.0);
@@ -402,8 +405,11 @@ impl Ai {
                 }
                 egui::Grid::new(("catalog", task.title())).num_columns(3).spacing([16.0, 6.0]).show(ui, |ui| {
                     for (i, k) in CATALOG.iter().enumerate().filter(|(_, k)| k.task == task && !installed.contains(&k.file)) {
-                        ui.label(tr(k.label));
-                        ui.label(format!("{} MB", k.mb));
+                        crate::label_cell(ui, label_width, tr(k.label));
+                        ui.allocate_ui_with_layout(egui::vec2(mb_width, ui.spacing().interact_size.y), egui::Layout::right_to_left(egui::Align::Center), |ui| {
+                            ui.set_min_width(mb_width);
+                            ui.label(format!("{} MB", k.mb));
+                        });
                         ui.horizontal(|ui| self.download_button(ui, Download::Model(i), tr("Download")));
                         ui.end_row();
                     }
@@ -477,7 +483,7 @@ pub(super) fn run_tool(task: Task, model: &Known, tune: &Tune, track: &crate::tr
         }
         (Task::Stems, Tune::Stems(t)) => {
             if !t.write.contains(&true) {
-                return Err(tr("choose at least one stem to write (AI Models → Settings)").into());
+                return Err(tr("choose at least one stem to write (AI Models » Settings)").into());
             }
             let dir = reserve_dir(&track.path, "stems")?;
             let result = (|| {

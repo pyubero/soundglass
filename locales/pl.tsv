@@ -360,8 +360,8 @@ Silence	Cisza
 Silent pieces are left out, so nothing is made up there	Ciche fragmenty są pomijane, więc nic tam nie jest zmyślane
 Skip quieter than	Pomiń ciszej niż
 Small: about 6 MB for a 4-minute stem	Mały: około 6 MB na 4-minutową ścieżkę
-Space, ←, →, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Spacja, ←, →, Page Up, Page Down, L (Zapętl zaznaczenie), Esc i Enter są stałe.
-Space, ←, →, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Spacja, ←, →, Page Up, Page Down, L, Esc, Enter i Ctrl+C/X/V
+Space, ⏴, ⏵, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Spacja, ⏴, ⏵, Page Up, Page Down, L (Zapętl zaznaczenie), Esc i Enter są stałe.
+Space, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Spacja, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter i Ctrl+C/X/V
 Spectrogram	Spektrogram
 Spectrogram settings	Ustawienia spektrogramu
 Spectrogram — {name}	Spektrogram — {name}
@@ -468,7 +468,7 @@ Zoom in (scroll; right-drag to move along)	Powiększ (przewijanie; przeciągnij 
 Zoom out	Pomniejsz
 a GPU library was missing from the download	w pobranych plikach brakowało biblioteki GPU
 add an AcoustID key in Settings	dodaj klucz AcoustID w Ustawieniach
-after Local AI → Find Beats	po Lokalna AI → Znajdź uderzenia
+after Local AI » Find Beats	po Lokalna AI » Znajdź uderzenia
 after loading	po wczytaniu
 all {n} tracks in this folder	wszystkich utworów w tym folderze ({n})
 already normal	już normalnie
@@ -476,14 +476,14 @@ another AI tool is running	działa inne narzędzie AI
 as it is	bez zmian
 can't make a folder next to the track ({e})	nie można utworzyć folderu obok utworu ({e})
 can't save a copy next to the original ({e})	nie można zapisać kopii obok oryginału ({e})
-choose at least one stem to write (AI Models → Settings)	wybierz co najmniej jedną ścieżkę do zapisania (Modele AI → Ustawienia)
+choose at least one stem to write (AI Models » Settings)	wybierz co najmniej jedną ścieżkę do zapisania (Modele AI » Ustawienia)
 close the tag editor first	najpierw zamknij edytor tagów
 hop {hop} for this length	krok {hop} dla tej długości
 line {line}: {key}="{v}": invalid value	wiersz {line}: {key}="{v}": nieprawidłowa wartość
 measuring…	pomiar…
 mode="{other}": invalid value	mode="{other}": nieprawidłowa wartość
-needs a model: Local AI → AI Models…	wymaga modelu: Lokalna AI → Modele AI…
-needs the AI runtime: Local AI → Download AI Runtime…	wymaga środowiska AI: Lokalna AI → Pobierz środowisko AI…
+needs a model: Local AI » AI Models…	wymaga modelu: Lokalna AI » Modele AI…
+needs the AI runtime: Local AI » Download AI Runtime…	wymaga środowiska AI: Lokalna AI » Pobierz środowisko AI…
 new image	nowy obraz
 no audio track	brak ścieżki dźwiękowej
 no channels	brak kanałów
@@ -546,6 +546,6 @@ writing the tags would change the audio, so nothing was written	zapis tagów zmi
 {task} (selection)	{task} (zaznaczenie)
 {what} installed.	Zainstalowano: {what}.
 {what}: the download stopped.	{what}: pobieranie zatrzymane.
-→ {n}	→ {n}
+» {n}	» {n}
 −14 streaming, −23 TV	−14 streaming, −23 TV
 −60 silence, −40 hiss	−60 cisza, −40 szum

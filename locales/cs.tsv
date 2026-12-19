@@ -360,8 +360,8 @@ Silence	Ticho
 Silent pieces are left out, so nothing is made up there	Tichá místa se vynechají, takže se tam nic nevymýšlí
 Skip quieter than	Přeskočit tišší než
 Small: about 6 MB for a 4-minute stem	Malá: asi 6 MB na 4minutovou stopu
-Space, ←, →, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Mezerník, ←, →, Page Up, Page Down, L (Opakovat výběr), Esc a Enter jsou pevné.
-Space, ←, →, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Mezerník, ←, →, Page Up, Page Down, L, Esc, Enter a Ctrl+C/X/V
+Space, ⏴, ⏵, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Mezerník, ⏴, ⏵, Page Up, Page Down, L (Opakovat výběr), Esc a Enter jsou pevné.
+Space, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Mezerník, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter a Ctrl+C/X/V
 Spectrogram	Spektrogram
 Spectrogram settings	Nastavení spektrogramu
 Spectrogram — {name}	Spektrogram — {name}
@@ -468,7 +468,7 @@ Zoom in (scroll; right-drag to move along)	Přiblížit (kolečko; tažením pra
 Zoom out	Oddálit
 a GPU library was missing from the download	ve stažených souborech chyběla knihovna GPU
 add an AcoustID key in Settings	přidejte klíč AcoustID v Nastavení
-after Local AI → Find Beats	po Místní AI → Najít doby
+after Local AI » Find Beats	po Místní AI » Najít doby
 after loading	po načtení
 all {n} tracks in this folder	všech {n} skladeb v této složce
 already normal	už normální
@@ -476,14 +476,14 @@ another AI tool is running	běží jiný nástroj AI
 as it is	beze změny
 can't make a folder next to the track ({e})	vedle skladby nelze vytvořit složku ({e})
 can't save a copy next to the original ({e})	vedle originálu nelze uložit kopii ({e})
-choose at least one stem to write (AI Models → Settings)	zvolte alespoň jednu stopu k zápisu (Modely AI → Nastavení)
+choose at least one stem to write (AI Models » Settings)	zvolte alespoň jednu stopu k zápisu (Modely AI » Nastavení)
 close the tag editor first	nejdřív zavřete editor tagů
 hop {hop} for this length	krok {hop} pro tuto délku
 line {line}: {key}="{v}": invalid value	řádek {line}: {key}="{v}": neplatná hodnota
 measuring…	měření…
 mode="{other}": invalid value	mode="{other}": neplatná hodnota
-needs a model: Local AI → AI Models…	potřebuje model: Místní AI → Modely AI…
-needs the AI runtime: Local AI → Download AI Runtime…	potřebuje běhové prostředí AI: Místní AI → Stáhnout běhové prostředí AI…
+needs a model: Local AI » AI Models…	potřebuje model: Místní AI » Modely AI…
+needs the AI runtime: Local AI » Download AI Runtime…	potřebuje běhové prostředí AI: Místní AI » Stáhnout běhové prostředí AI…
 new image	nový obrázek
 no audio track	žádná zvuková stopa
 no channels	žádné kanály
@@ -546,6 +546,6 @@ writing the tags would change the audio, so nothing was written	zápis tagů by 
 {task} (selection)	{task} (výběr)
 {what} installed.	Nainstalováno: {what}.
 {what}: the download stopped.	{what}: stahování se zastavilo.
-→ {n}	→ {n}
+» {n}	» {n}
 −14 streaming, −23 TV	−14 streamování, −23 TV
 −60 silence, −40 hiss	−60 ticho, −40 šum

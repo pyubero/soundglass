@@ -360,8 +360,8 @@ Silence	Liniște
 Silent pieces are left out, so nothing is made up there	Porțiunile tăcute sunt omise, deci acolo nu se inventează nimic
 Skip quieter than	Omite sub
 Small: about 6 MB for a 4-minute stem	Mic: cam 6 MB pentru o pistă de 4 minute
-Space, ←, →, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Spațiu, ←, →, Page Up, Page Down, L (Repetă selecția), Esc și Enter sunt fixe.
-Space, ←, →, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Spațiu, ←, →, Page Up, Page Down, L, Esc, Enter și Ctrl+C/X/V
+Space, ⏴, ⏵, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Spațiu, ⏴, ⏵, Page Up, Page Down, L (Repetă selecția), Esc și Enter sunt fixe.
+Space, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Spațiu, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter și Ctrl+C/X/V
 Spectrogram	Spectrogramă
 Spectrogram settings	Setări spectrogramă
 Spectrogram — {name}	Spectrogramă — {name}
@@ -468,7 +468,7 @@ Zoom in (scroll; right-drag to move along)	Mărește (derulare; trage cu dreapta
 Zoom out	Micșorează
 a GPU library was missing from the download	o bibliotecă GPU lipsea din descărcare
 add an AcoustID key in Settings	adaugă o cheie AcoustID în Setări
-after Local AI → Find Beats	după AI local → Găsește bătăile
+after Local AI » Find Beats	după AI local » Găsește bătăile
 after loading	după încărcare
 all {n} tracks in this folder	toate cele {n} piese din acest dosar
 already normal	deja normal
@@ -476,14 +476,14 @@ another AI tool is running	rulează alt instrument AI
 as it is	așa cum e
 can't make a folder next to the track ({e})	nu se poate crea un dosar lângă piesă ({e})
 can't save a copy next to the original ({e})	nu se poate salva o copie lângă original ({e})
-choose at least one stem to write (AI Models → Settings)	alege cel puțin o pistă de scris (Modele AI → Setări)
+choose at least one stem to write (AI Models » Settings)	alege cel puțin o pistă de scris (Modele AI » Setări)
 close the tag editor first	închide mai întâi editorul de etichete
 hop {hop} for this length	pas {hop} pentru această durată
 line {line}: {key}="{v}": invalid value	linia {line}: {key}="{v}": valoare nevalidă
 measuring…	se măsoară…
 mode="{other}": invalid value	mode="{other}": valoare nevalidă
-needs a model: Local AI → AI Models…	necesită un model: AI local → Modele AI…
-needs the AI runtime: Local AI → Download AI Runtime…	necesită mediul de rulare AI: AI local → Descarcă mediul de rulare AI…
+needs a model: Local AI » AI Models…	necesită un model: AI local » Modele AI…
+needs the AI runtime: Local AI » Download AI Runtime…	necesită mediul de rulare AI: AI local » Descarcă mediul de rulare AI…
 new image	imagine nouă
 no audio track	nicio pistă audio
 no channels	niciun canal
@@ -546,6 +546,6 @@ writing the tags would change the audio, so nothing was written	scrierea etichet
 {task} (selection)	{task} (selecție)
 {what} installed.	{what} instalat.
 {what}: the download stopped.	{what}: descărcarea s-a oprit.
-→ {n}	→ {n}
+» {n}	» {n}
 −14 streaming, −23 TV	−14 streaming, −23 TV
 −60 silence, −40 hiss	−60 liniște, −40 șuierat

@@ -360,8 +360,8 @@ Silence	Silenzio
 Silent pieces are left out, so nothing is made up there	Le parti silenziose vengono escluse, quindi lì non si inventa nulla
 Skip quieter than	Salta sotto
 Small: about 6 MB for a 4-minute stem	Piccolo: circa 6 MB per una traccia separata di 4 minuti
-Space, ←, →, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Spazio, ←, →, Pag su, Pag giù, L (Ripeti la selezione), Esc e Invio sono fissi.
-Space, ←, →, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Spazio, ←, →, Pag su, Pag giù, L, Esc, Invio e Ctrl+C/X/V
+Space, ⏴, ⏵, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Spazio, ⏴, ⏵, Pag su, Pag giù, L (Ripeti la selezione), Esc e Invio sono fissi.
+Space, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Spazio, ⏴, ⏵, Pag su, Pag giù, L, Esc, Invio e Ctrl+C/X/V
 Spectrogram	Spettrogramma
 Spectrogram settings	Impostazioni dello spettrogramma
 Spectrogram — {name}	Spettrogramma — {name}
@@ -468,7 +468,7 @@ Zoom in (scroll; right-drag to move along)	Ingrandisci (scorri; trascina col tas
 Zoom out	Rimpicciolisci
 a GPU library was missing from the download	mancava una libreria GPU nel download
 add an AcoustID key in Settings	aggiungi una chiave AcoustID nelle Impostazioni
-after Local AI → Find Beats	dopo IA locale → Trova i battiti
+after Local AI » Find Beats	dopo IA locale » Trova i battiti
 after loading	dopo il caricamento
 all {n} tracks in this folder	tutti i {n} brani di questa cartella
 already normal	già normale
@@ -476,14 +476,14 @@ another AI tool is running	è in corso un altro strumento IA
 as it is	com'è
 can't make a folder next to the track ({e})	impossibile creare una cartella accanto al brano ({e})
 can't save a copy next to the original ({e})	impossibile salvare una copia accanto all'originale ({e})
-choose at least one stem to write (AI Models → Settings)	scegli almeno una traccia da scrivere (Modelli IA → Impostazioni)
+choose at least one stem to write (AI Models » Settings)	scegli almeno una traccia da scrivere (Modelli IA » Impostazioni)
 close the tag editor first	chiudi prima l'editor dei tag
 hop {hop} for this length	passo {hop} per questa durata
 line {line}: {key}="{v}": invalid value	riga {line}: {key}="{v}": valore non valido
 measuring…	misurazione…
 mode="{other}": invalid value	mode="{other}": valore non valido
-needs a model: Local AI → AI Models…	serve un modello: IA locale → Modelli IA…
-needs the AI runtime: Local AI → Download AI Runtime…	serve il motore IA: IA locale → Scarica il motore IA…
+needs a model: Local AI » AI Models…	serve un modello: IA locale » Modelli IA…
+needs the AI runtime: Local AI » Download AI Runtime…	serve il motore IA: IA locale » Scarica il motore IA…
 new image	nuova immagine
 no audio track	nessuna traccia audio
 no channels	nessun canale
@@ -546,6 +546,6 @@ writing the tags would change the audio, so nothing was written	scrivere i tag c
 {task} (selection)	{task} (selezione)
 {what} installed.	{what} installato.
 {what}: the download stopped.	{what}: il download si è interrotto.
-→ {n}	→ {n}
+» {n}	» {n}
 −14 streaming, −23 TV	−14 streaming, −23 TV
 −60 silence, −40 hiss	−60 silenzio, −40 fruscio

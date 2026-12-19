@@ -360,8 +360,8 @@ Silence	Silencio
 Silent pieces are left out, so nothing is made up there	Os anacos en silencio omítense, así que alí non se inventa nada
 Skip quieter than	Omitir o máis suave ca
 Small: about 6 MB for a 4-minute stem	Pequeno: uns 6 MB por pista separada de 4 minutos
-Space, ←, →, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Espazo, ←, →, Re Páx, Av Páx, L (Repetir a selección), Esc e Intro son fixas.
-Space, ←, →, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Espazo, ←, →, Re Páx, Av Páx, L, Esc, Intro e Ctrl+C/X/V
+Space, ⏴, ⏵, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Espazo, ⏴, ⏵, Re Páx, Av Páx, L (Repetir a selección), Esc e Intro son fixas.
+Space, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Espazo, ⏴, ⏵, Re Páx, Av Páx, L, Esc, Intro e Ctrl+C/X/V
 Spectrogram	Espectrograma
 Spectrogram settings	Configuración do espectrograma
 Spectrogram — {name}	Espectrograma — {name}
@@ -468,7 +468,7 @@ Zoom in (scroll; right-drag to move along)	Ampliar (desprazar; arrastrar co bot�
 Zoom out	Reducir
 a GPU library was missing from the download	faltaba unha biblioteca de GPU na descarga
 add an AcoustID key in Settings	engade unha clave de AcoustID na Configuración
-after Local AI → Find Beats	despois de IA local → Atopar pulsos
+after Local AI » Find Beats	despois de IA local » Atopar pulsos
 after loading	despois de cargar
 all {n} tracks in this folder	as {n} pistas deste cartafol
 already normal	xa é normal
@@ -476,14 +476,14 @@ another AI tool is running	hai outra ferramenta de IA en marcha
 as it is	tal cal
 can't make a folder next to the track ({e})	non se pode crear un cartafol xunto á pista ({e})
 can't save a copy next to the original ({e})	non se pode gardar unha copia xunto ao orixinal ({e})
-choose at least one stem to write (AI Models → Settings)	escolle polo menos unha pista para escribir (Modelos de IA → Configuración)
+choose at least one stem to write (AI Models » Settings)	escolle polo menos unha pista para escribir (Modelos de IA » Configuración)
 close the tag editor first	pecha primeiro o editor de etiquetas
 hop {hop} for this length	salto {hop} para esta duración
 line {line}: {key}="{v}": invalid value	liña {line}: {key}="{v}": valor non válido
 measuring…	medindo…
 mode="{other}": invalid value	mode="{other}": valor non válido
-needs a model: Local AI → AI Models…	precisa un modelo: IA local → Modelos de IA…
-needs the AI runtime: Local AI → Download AI Runtime…	precisa o contorno de execución de IA: IA local → Descargar o contorno de execución de IA…
+needs a model: Local AI » AI Models…	precisa un modelo: IA local » Modelos de IA…
+needs the AI runtime: Local AI » Download AI Runtime…	precisa o contorno de execución de IA: IA local » Descargar o contorno de execución de IA…
 new image	imaxe nova
 no audio track	non hai pista de audio
 no channels	sen canles
@@ -546,6 +546,6 @@ writing the tags would change the audio, so nothing was written	escribir as etiq
 {task} (selection)	{task} (selección)
 {what} installed.	{what} instalado.
 {what}: the download stopped.	{what}: a descarga detívose.
-→ {n}	→ {n}
+» {n}	» {n}
 −14 streaming, −23 TV	−14 streaming, −23 TV
 −60 silence, −40 hiss	−60 silencio, −40 asubío

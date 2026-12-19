@@ -360,8 +360,8 @@ Silence	Stilhed
 Silent pieces are left out, so nothing is made up there	Stille passager udelades, så intet bliver opfundet dér
 Skip quieter than	Spring over, hvis svagere end
 Small: about 6 MB for a 4-minute stem	Lille: cirka 6 MB for et 4 minutter langt spor
-Space, ←, →, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Mellemrum, ←, →, Page Up, Page Down, L (Gentag markering), Esc og Enter er faste.
-Space, ←, →, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Mellemrum, ←, →, Page Up, Page Down, L, Esc, Enter og Ctrl+C/X/V
+Space, ⏴, ⏵, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Mellemrum, ⏴, ⏵, Page Up, Page Down, L (Gentag markering), Esc og Enter er faste.
+Space, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Mellemrum, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter og Ctrl+C/X/V
 Spectrogram	Spektrogram
 Spectrogram settings	Spektrogramindstillinger
 Spectrogram — {name}	Spektrogram — {name}
@@ -468,7 +468,7 @@ Zoom in (scroll; right-drag to move along)	Zoom ind (rul; højretræk for at fly
 Zoom out	Zoom ud
 a GPU library was missing from the download	et GPU-bibliotek manglede i downloaden
 add an AcoustID key in Settings	tilføj en AcoustID-nøgle i Indstillinger
-after Local AI → Find Beats	efter Lokal AI → Find slag
+after Local AI » Find Beats	efter Lokal AI » Find slag
 after loading	efter indlæsning
 all {n} tracks in this folder	alle {n} numre i denne mappe
 already normal	allerede normal
@@ -476,14 +476,14 @@ another AI tool is running	et andet AI-værktøj kører
 as it is	som det er
 can't make a folder next to the track ({e})	kan ikke oprette en mappe ved siden af nummeret ({e})
 can't save a copy next to the original ({e})	kan ikke gemme en kopi ved siden af originalen ({e})
-choose at least one stem to write (AI Models → Settings)	vælg mindst ét spor at skrive (AI-modeller → Indstillinger)
+choose at least one stem to write (AI Models » Settings)	vælg mindst ét spor at skrive (AI-modeller » Indstillinger)
 close the tag editor first	luk tag-editoren først
 hop {hop} for this length	spring {hop} for denne længde
 line {line}: {key}="{v}": invalid value	linje {line}: {key}="{v}": ugyldig værdi
 measuring…	måler…
 mode="{other}": invalid value	mode="{other}": ugyldig værdi
-needs a model: Local AI → AI Models…	kræver en model: Lokal AI → AI-modeller…
-needs the AI runtime: Local AI → Download AI Runtime…	kræver AI-kørselsmiljøet: Lokal AI → Download AI-kørselsmiljø…
+needs a model: Local AI » AI Models…	kræver en model: Lokal AI » AI-modeller…
+needs the AI runtime: Local AI » Download AI Runtime…	kræver AI-kørselsmiljøet: Lokal AI » Download AI-kørselsmiljø…
 new image	nyt billede
 no audio track	intet lydspor
 no channels	ingen kanaler
@@ -546,6 +546,6 @@ writing the tags would change the audio, so nothing was written	at skrive tags v
 {task} (selection)	{task} (markering)
 {what} installed.	{what} installeret.
 {what}: the download stopped.	{what}: overførslen stoppede.
-→ {n}	→ {n}
+» {n}	» {n}
 −14 streaming, −23 TV	−14 streaming, −23 tv
 −60 silence, −40 hiss	−60 stilhed, −40 sus

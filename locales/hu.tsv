@@ -360,8 +360,8 @@ Silence	Csend
 Silent pieces are left out, so nothing is made up there	A csendes részek kimaradnak, így ott semmi sem lesz kitalálva
 Skip quieter than	Kihagyás, ha halkabb, mint
 Small: about 6 MB for a 4-minute stem	Kicsi: kb. 6 MB egy 4 perces sávra
-Space, ←, →, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Szóköz, ←, →, Page Up, Page Down, L (Kijelölés ismétlése), Esc és Enter rögzített.
-Space, ←, →, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Szóköz, ←, →, Page Up, Page Down, L, Esc, Enter és Ctrl+C/X/V
+Space, ⏴, ⏵, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Szóköz, ⏴, ⏵, Page Up, Page Down, L (Kijelölés ismétlése), Esc és Enter rögzített.
+Space, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Szóköz, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter és Ctrl+C/X/V
 Spectrogram	Spektrogram
 Spectrogram settings	Spektrogram-beállítások
 Spectrogram — {name}	Spektrogram — {name}
@@ -468,7 +468,7 @@ Zoom in (scroll; right-drag to move along)	Nagyítás (görgetés; jobb gombos h
 Zoom out	Kicsinyítés
 a GPU library was missing from the download	egy GPU-könyvtár hiányzott a letöltésből
 add an AcoustID key in Settings	adjon meg egy AcoustID-kulcsot a Beállításokban
-after Local AI → Find Beats	a Helyi MI → Ütések keresése után
+after Local AI » Find Beats	a Helyi MI » Ütések keresése után
 after loading	betöltés után
 all {n} tracks in this folder	a mappa mind a(z) {n} száma
 already normal	már normál
@@ -476,14 +476,14 @@ another AI tool is running	egy másik MI-eszköz fut
 as it is	ahogy van
 can't make a folder next to the track ({e})	nem hozható létre mappa a szám mellett ({e})
 can't save a copy next to the original ({e})	nem menthető másolat az eredeti mellé ({e})
-choose at least one stem to write (AI Models → Settings)	válasszon legalább egy írandó sávot (MI-modellek → Beállítások)
+choose at least one stem to write (AI Models » Settings)	válasszon legalább egy írandó sávot (MI-modellek » Beállítások)
 close the tag editor first	előbb zárja be a címkeszerkesztőt
 hop {hop} for this length	lépésköz {hop} ehhez a hosszhoz
 line {line}: {key}="{v}": invalid value	{line}. sor: {key}="{v}": érvénytelen érték
 measuring…	mérés…
 mode="{other}": invalid value	mode="{other}": érvénytelen érték
-needs a model: Local AI → AI Models…	modell kell: Helyi MI → MI-modellek…
-needs the AI runtime: Local AI → Download AI Runtime…	MI-futtatókörnyezet kell: Helyi MI → MI-futtatókörnyezet letöltése…
+needs a model: Local AI » AI Models…	modell kell: Helyi MI » MI-modellek…
+needs the AI runtime: Local AI » Download AI Runtime…	MI-futtatókörnyezet kell: Helyi MI » MI-futtatókörnyezet letöltése…
 new image	új kép
 no audio track	nincs hangsáv
 no channels	nincsenek csatornák
@@ -546,6 +546,6 @@ writing the tags would change the audio, so nothing was written	a címkék írá
 {task} (selection)	{task} (kijelölés)
 {what} installed.	{what} telepítve.
 {what}: the download stopped.	{what}: a letöltés leállt.
-→ {n}	→ {n}
+» {n}	» {n}
 −14 streaming, −23 TV	−14 streaming, −23 tévé
 −60 silence, −40 hiss	−60 csend, −40 sistergés

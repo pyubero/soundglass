@@ -360,8 +360,8 @@ Silence	無音
 Silent pieces are left out, so nothing is made up there	無音部分は除外するので、そこに何かを作り出すことはありません
 Skip quieter than	これより小さい音を飛ばす
 Small: about 6 MB for a 4-minute stem	小: 4 分のステムで約 6 MB
-Space, ←, →, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Space、←、→、Page Up、Page Down、L (選択範囲をループ)、Esc、Enter は固定です。
-Space, ←, →, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Space、←、→、Page Up、Page Down、L、Esc、Enter、Ctrl+C/X/V
+Space, ⏴, ⏵, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Space、⏴、⏵、Page Up、Page Down、L (選択範囲をループ)、Esc、Enter は固定です。
+Space, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Space、⏴、⏵、Page Up、Page Down、L、Esc、Enter、Ctrl+C/X/V
 Spectrogram	スペクトログラム
 Spectrogram settings	スペクトログラムの設定
 Spectrogram — {name}	スペクトログラム — {name}
@@ -468,7 +468,7 @@ Zoom in (scroll; right-drag to move along)	拡大 (スクロール、右ドラ�
 Zoom out	縮小
 a GPU library was missing from the download	ダウンロードに GPU ライブラリが含まれていませんでした
 add an AcoustID key in Settings	設定で AcoustID キーを追加してください
-after Local AI → Find Beats	ローカル AI → 拍を検出 の後
+after Local AI » Find Beats	ローカル AI » 拍を検出 の後
 after loading	読み込み後
 all {n} tracks in this folder	このフォルダーの全 {n} トラック
 already normal	既に標準です
@@ -476,14 +476,14 @@ another AI tool is running	別の AI ツールが実行中です
 as it is	そのまま
 can't make a folder next to the track ({e})	トラックの隣にフォルダーを作れません ({e})
 can't save a copy next to the original ({e})	元のファイルの隣にコピーを保存できません ({e})
-choose at least one stem to write (AI Models → Settings)	書き込むステムを 1 つ以上選んでください (AI モデル → 設定)
+choose at least one stem to write (AI Models » Settings)	書き込むステムを 1 つ以上選んでください (AI モデル » 設定)
 close the tag editor first	先にタグエディターを閉じてください
 hop {hop} for this length	この長さではホップ {hop}
 line {line}: {key}="{v}": invalid value	{line} 行目: {key}="{v}": 無効な値
 measuring…	測定中…
 mode="{other}": invalid value	mode="{other}": 無効な値
-needs a model: Local AI → AI Models…	モデルが必要です: ローカル AI → AI モデル…
-needs the AI runtime: Local AI → Download AI Runtime…	AI ランタイムが必要です: ローカル AI → AI ランタイムをダウンロード…
+needs a model: Local AI » AI Models…	モデルが必要です: ローカル AI » AI モデル…
+needs the AI runtime: Local AI » Download AI Runtime…	AI ランタイムが必要です: ローカル AI » AI ランタイムをダウンロード…
 new image	新しい画像
 no audio track	オーディオトラックがありません
 no channels	チャンネルがありません
@@ -546,6 +546,6 @@ writing the tags would change the audio, so nothing was written	タグを書き�
 {task} (selection)	{task} (選択範囲)
 {what} installed.	{what} をインストールしました。
 {what}: the download stopped.	{what}: ダウンロードが止まりました。
-→ {n}	→ {n}
+» {n}	» {n}
 −14 streaming, −23 TV	−14 ストリーミング、−23 テレビ
 −60 silence, −40 hiss	−60 無音、−40 ヒスノイズ

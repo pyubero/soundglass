@@ -360,8 +360,8 @@ Silence	Tystnad
 Silent pieces are left out, so nothing is made up there	Tysta partier utelämnas, så inget hittas på där
 Skip quieter than	Hoppa över tystare än
 Small: about 6 MB for a 4-minute stem	Liten: cirka 6 MB för ett 4 minuter långt delspår
-Space, ←, →, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Mellanslag, ←, →, Page Up, Page Down, L (Upprepa markering), Esc och Enter är fasta.
-Space, ←, →, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Mellanslag, ←, →, Page Up, Page Down, L, Esc, Enter och Ctrl+C/X/V
+Space, ⏴, ⏵, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Mellanslag, ⏴, ⏵, Page Up, Page Down, L (Upprepa markering), Esc och Enter är fasta.
+Space, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Mellanslag, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter och Ctrl+C/X/V
 Spectrogram	Spektrogram
 Spectrogram settings	Spektrograminställningar
 Spectrogram — {name}	Spektrogram — {name}
@@ -468,7 +468,7 @@ Zoom in (scroll; right-drag to move along)	Zooma in (scrolla; högerdra för att
 Zoom out	Zooma ut
 a GPU library was missing from the download	ett GPU-bibliotek saknades i nedladdningen
 add an AcoustID key in Settings	lägg till en AcoustID-nyckel i Inställningar
-after Local AI → Find Beats	efter Lokal AI → Hitta slag
+after Local AI » Find Beats	efter Lokal AI » Hitta slag
 after loading	efter inläsning
 all {n} tracks in this folder	alla {n} spår i den här mappen
 already normal	redan normal
@@ -476,14 +476,14 @@ another AI tool is running	ett annat AI-verktyg körs
 as it is	som det är
 can't make a folder next to the track ({e})	kan inte skapa en mapp bredvid spåret ({e})
 can't save a copy next to the original ({e})	kan inte spara en kopia bredvid originalet ({e})
-choose at least one stem to write (AI Models → Settings)	välj minst ett delspår att skriva (AI-modeller → Inställningar)
+choose at least one stem to write (AI Models » Settings)	välj minst ett delspår att skriva (AI-modeller » Inställningar)
 close the tag editor first	stäng taggredigeraren först
 hop {hop} for this length	hopp {hop} för den här längden
 line {line}: {key}="{v}": invalid value	rad {line}: {key}="{v}": ogiltigt värde
 measuring…	mäter…
 mode="{other}": invalid value	mode="{other}": ogiltigt värde
-needs a model: Local AI → AI Models…	behöver en modell: Lokal AI → AI-modeller…
-needs the AI runtime: Local AI → Download AI Runtime…	behöver AI-körmiljön: Lokal AI → Ladda ner AI-körmiljö…
+needs a model: Local AI » AI Models…	behöver en modell: Lokal AI » AI-modeller…
+needs the AI runtime: Local AI » Download AI Runtime…	behöver AI-körmiljön: Lokal AI » Ladda ner AI-körmiljö…
 new image	ny bild
 no audio track	inget ljudspår
 no channels	inga kanaler
@@ -546,6 +546,6 @@ writing the tags would change the audio, so nothing was written	att skriva tagga
 {task} (selection)	{task} (markering)
 {what} installed.	{what} installerad.
 {what}: the download stopped.	{what}: hämtningen stoppades.
-→ {n}	→ {n}
+» {n}	» {n}
 −14 streaming, −23 TV	−14 streaming, −23 tv
 −60 silence, −40 hiss	−60 tystnad, −40 brus

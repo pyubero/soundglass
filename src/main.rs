@@ -868,7 +868,7 @@ impl eframe::App for App {
                     ui.menu_button(tr("Practice"), |ui| {
                         ui.checkbox(&mut self.looping, tr("Loop selection")).on_hover_text("L");
                         let mut on = self.metronome;
-                        if ui.add_enabled(beats_found, egui::Checkbox::new(&mut on, tr("Metronome"))).on_hover_text(format!("Clicks on the found beats {}", key_text(Command::Metronome))).on_disabled_hover_text(tr("after Local AI → Find Beats")).clicked() {
+                        if ui.add_enabled(beats_found, egui::Checkbox::new(&mut on, tr("Metronome"))).on_hover_text(format!("Clicks on the found beats {}", key_text(Command::Metronome))).on_disabled_hover_text(tr("after Local AI » Find Beats")).clicked() {
                             commands.push(Command::Metronome);
                         }
                         let mut on = self.show_spectrum;
@@ -1320,8 +1320,12 @@ fn tag_fields(ui: &mut egui::Ui, editor: &mut Option<TagEditor>, estimate: tempo
 fn info_panel(ui: &mut egui::Ui, track: &Track, file_size: Option<u64>, editor: &mut Option<TagEditor>, can_edit: Result<(), &str>, practice: bool) -> Option<TagClick> {
     let mut click = None;
     // Fill the panel's width: shrinking to the content made it shrink with it (as in lightview).
+    let sections = info_rows(track, file_size, practice);
+    let raw = track.info.get().map(|i| i.raw.clone()).unwrap_or_default();
+    let names = sections.iter().flat_map(|(_, rows)| rows.iter().map(|(n, _)| tr(n).to_string())).chain(raw.iter().map(|(n, _)| n.clone()));
+    let name_width = widest(ui, names);
     egui::ScrollArea::vertical().auto_shrink([false, true]).show(ui, |ui| {
-        for (section, rows) in info_rows(track, file_size, practice) {
+        for (section, rows) in sections {
             egui::CollapsingHeader::new(tr(section)).default_open(true).show(ui, |ui| {
                 if section == "Tags" {
                     if editor.is_some() {
@@ -1336,9 +1340,9 @@ fn info_panel(ui: &mut egui::Ui, track: &Track, file_size: Option<u64>, editor: 
                 }
                 egui::Grid::new(section).num_columns(2).spacing([12.0, 6.0]).show(ui, |ui| {
                     // Tags ends with every tag as the file has it.
-                    let raw = if section == "Tags" { track.info.get().map(|i| i.raw.clone()).unwrap_or_default() } else { Vec::new() };
+                    let raw = if section == "Tags" { raw.clone() } else { Vec::new() };
                     for (name, value) in rows.into_iter().map(|(n, v)| (tr(n).to_string(), v)).chain(raw) {
-                        ui.label(name);
+                        label_cell(ui, name_width, name);
                         ui.add(egui::Label::new(value).wrap());
                         ui.end_row();
                     }
@@ -2857,7 +2861,7 @@ impl App {
                 Ok(_) => None,
             };
             if let Ok(n) = &name && !n.is_empty() {
-                ui.label(trf("→ {n}", &[("n", &n)]));
+                ui.label(trf("» {n}", &[("n", &n)]));
             }
             if let Some(why) = &why {
                 ui.colored_label(ui.visuals().warn_fg_color, why.as_str());
@@ -3036,23 +3040,28 @@ impl App {
         let height = ctx.content_rect().height() * 0.6;
         let modal = egui::Modal::new(egui::Id::unique("shortcuts")).show(ctx, |ui| {
             ui.heading(tr("Keyboard Shortcuts"));
-            ui.weak(tr("Space, ←, →, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed."));
+            ui.weak(tr("Space, ⏴, ⏵, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed."));
             if let Some(e) = &self.shortcut_error {
                 ui.colored_label(ui.visuals().warn_fg_color, e);
             }
             let keys = keys::shortcuts(&self.settings.shortcuts);
+            let menus = keys::bindable_menus();
+            let ctx = ui.ctx().clone();
+            let key_texts = |c: Command| keys.iter().filter(|(_, k)| *k == c).map(|(sc, _)| ctx.format_shortcut(sc)).collect::<Vec<_>>().join(", ");
+            let name_width = widest(ui, menus.iter().flat_map(|(_, items)| items.iter().map(|(_, name)| name)));
+            let key_width = widest(ui, menus.iter().flat_map(|(_, items)| items.iter().map(|(c, _)| key_texts(*c))).chain([tr("Press keys… (Esc to cancel)").to_string()]));
             egui::ScrollArea::vertical().max_height(height).show(ui, |ui| {
-                for (menu, items) in keys::bindable_menus() {
+                for (menu, items) in menus {
                     ui.add_space(6.0);
                     ui.strong(tr(menu));
                     egui::Grid::new(("shortcuts", menu)).num_columns(3).striped(true).min_col_width(120.0).show(ui, |ui| {
                         for (command, name) in items {
-                            ui.label(name);
-                            let current: Vec<String> = keys.iter().filter(|(_, c)| *c == command).map(|(sc, _)| ui.ctx().format_shortcut(sc)).collect();
+                            label_cell(ui, name_width, name);
+                            let current = key_texts(command);
                             if self.recording == Some(command) {
-                                ui.strong(tr("Press keys… (Esc to cancel)"));
+                                label_cell(ui, key_width, egui::RichText::new(tr("Press keys… (Esc to cancel)")).strong());
                             } else {
-                                ui.label(current.join(", "));
+                                label_cell(ui, key_width, &current);
                             }
                             ui.horizontal(|ui| {
                                 if ui.small_button(tr("Change")).clicked() {
@@ -3941,6 +3950,8 @@ fn transport(ui: &mut egui::Ui, playing: bool, has_next: bool, volume: f32, metr
     let mut actions = Vec::new();
     ui.horizontal(|ui| {
         ui.spacing_mut().item_spacing.x = gap;
+        // The row is as tall as play/pause from the start, so the small buttons centre on it too.
+        ui.set_min_height(size);
         // The volume and play-order buttons are the same size, so play/pause stays centred.
         let row = 3.0 * size + 2.0 * gap + 2.0 * (small + gap);
         ui.add_space(((ui.available_width() - row) / 2.0).max(0.0));
@@ -3959,7 +3970,7 @@ fn transport(ui: &mut egui::Ui, playing: bool, has_next: bool, volume: f32, metr
                         ui.checkbox(&mut on, tr("Metronome")).on_hover_text(tr("Clicks on the found beats"));
                         ui.add_enabled(on, egui::Slider::new(&mut clicks, 0.0..=1.0).show_value(false).text(tr("Clicks")));
                     }
-                    None => drop(ui.add_enabled(false, egui::Checkbox::new(&mut false, tr("Metronome"))).on_disabled_hover_text(tr("after Local AI → Find Beats"))),
+                    None => drop(ui.add_enabled(false, egui::Checkbox::new(&mut false, tr("Metronome"))).on_disabled_hover_text(tr("after Local AI » Find Beats"))),
                 }
             });
         if v != volume {
@@ -4025,6 +4036,23 @@ fn volume_gain(v: f32) -> f32 {
 }
 
 /// A round button with a drawn icon; screen readers get `label`.
+/// The width of the widest of `texts` in the body font: grids in separate sections set their
+/// first column to it, so their columns line up.
+pub(crate) fn widest<S: AsRef<str>>(ui: &egui::Ui, texts: impl IntoIterator<Item = S>) -> f32 {
+    let font = egui::TextStyle::Body.resolve(ui.style());
+    // Collected first: an iterator that reads the context (format_shortcut) would deadlock inside fonts_mut.
+    let texts: Vec<S> = texts.into_iter().collect();
+    ui.ctx().fonts_mut(|f| texts.iter().map(|t| f.layout_no_wrap(t.as_ref().to_owned(), font.clone(), egui::Color32::WHITE).size().x).fold(0.0, f32::max))
+}
+
+/// A grid cell at least `width` wide, holding a label.
+pub(crate) fn label_cell(ui: &mut egui::Ui, width: f32, text: impl Into<egui::WidgetText>) {
+    ui.horizontal(|ui| {
+        ui.set_min_width(width);
+        ui.label(text);
+    });
+}
+
 fn icon_button(ui: &mut egui::Ui, icon: Icon, label: &str, enabled: bool, size: f32) -> egui::Response {
     let sense = if enabled { egui::Sense::click() } else { egui::Sense::hover() };
     let (rect, response) = ui.allocate_exact_size(egui::vec2(size, size), sense);
@@ -4300,3 +4328,7 @@ mod tests {
         }
     }
 }
+
+// Headless renders of the UI for checking layout by eye (egui_kittest + wgpu); run by hand, see ui_shots.rs.
+#[cfg(test)]
+mod ui_shots;

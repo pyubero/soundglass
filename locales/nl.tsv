@@ -360,8 +360,8 @@ Silence	Stilte
 Silent pieces are left out, so nothing is made up there	Stille stukken worden overgeslagen, dus daar wordt niets verzonnen
 Skip quieter than	Overslaan als zachter dan
 Small: about 6 MB for a 4-minute stem	Klein: ongeveer 6 MB per spoor van 4 minuten
-Space, ←, →, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Spatie, ←, →, Page Up, Page Down, L (Selectie herhalen), Esc en Enter liggen vast.
-Space, ←, →, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Spatie, ←, →, Page Up, Page Down, L, Esc, Enter en Ctrl+C/X/V
+Space, ⏴, ⏵, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Spatie, ⏴, ⏵, Page Up, Page Down, L (Selectie herhalen), Esc en Enter liggen vast.
+Space, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Spatie, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter en Ctrl+C/X/V
 Spectrogram	Spectrogram
 Spectrogram settings	Spectrogram-instellingen
 Spectrogram — {name}	Spectrogram — {name}
@@ -468,7 +468,7 @@ Zoom in (scroll; right-drag to move along)	Inzoomen (scrollen; rechts slepen om 
 Zoom out	Uitzoomen
 a GPU library was missing from the download	er ontbrak een GPU-bibliotheek in de download
 add an AcoustID key in Settings	voeg een AcoustID-sleutel toe in Instellingen
-after Local AI → Find Beats	na Lokale AI → Tellen vinden
+after Local AI » Find Beats	na Lokale AI » Tellen vinden
 after loading	na laden
 all {n} tracks in this folder	alle {n} nummers in deze map
 already normal	al normaal
@@ -476,14 +476,14 @@ another AI tool is running	er draait al een andere AI-tool
 as it is	zoals het is
 can't make a folder next to the track ({e})	kan geen map naast het nummer maken ({e})
 can't save a copy next to the original ({e})	kan geen kopie naast het origineel opslaan ({e})
-choose at least one stem to write (AI Models → Settings)	kies minstens één spoor om te schrijven (AI-modellen → Instellingen)
+choose at least one stem to write (AI Models » Settings)	kies minstens één spoor om te schrijven (AI-modellen » Instellingen)
 close the tag editor first	sluit eerst de tag-editor
 hop {hop} for this length	stapgrootte {hop} voor deze lengte
 line {line}: {key}="{v}": invalid value	regel {line}: {key}="{v}": ongeldige waarde
 measuring…	meten…
 mode="{other}": invalid value	mode="{other}": ongeldige waarde
-needs a model: Local AI → AI Models…	heeft een model nodig: Lokale AI → AI-modellen…
-needs the AI runtime: Local AI → Download AI Runtime…	heeft de AI-runtime nodig: Lokale AI → AI-runtime downloaden…
+needs a model: Local AI » AI Models…	heeft een model nodig: Lokale AI » AI-modellen…
+needs the AI runtime: Local AI » Download AI Runtime…	heeft de AI-runtime nodig: Lokale AI » AI-runtime downloaden…
 new image	nieuwe afbeelding
 no audio track	geen audiospoor
 no channels	geen kanalen
@@ -546,6 +546,6 @@ writing the tags would change the audio, so nothing was written	tags schrijven z
 {task} (selection)	{task} (selectie)
 {what} installed.	{what} geïnstalleerd.
 {what}: the download stopped.	{what}: de download is gestopt.
-→ {n}	→ {n}
+» {n}	» {n}
 −14 streaming, −23 TV	−14 streaming, −23 tv
 −60 silence, −40 hiss	−60 stilte, −40 ruis

@@ -360,8 +360,8 @@ Silence	Hiljaisuus
 Silent pieces are left out, so nothing is made up there	Hiljaiset kohdat jätetään pois, joten niihin ei keksitä mitään
 Skip quieter than	Ohita hiljaisempi kuin
 Small: about 6 MB for a 4-minute stem	Pieni: noin 6 Mt 4 minuutin raitaa kohden
-Space, ←, →, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Välilyönti, ←, →, Page Up, Page Down, L (Toista valintaa), Esc ja Enter ovat kiinteitä.
-Space, ←, →, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Välilyönti, ←, →, Page Up, Page Down, L, Esc, Enter ja Ctrl+C/X/V
+Space, ⏴, ⏵, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Välilyönti, ⏴, ⏵, Page Up, Page Down, L (Toista valintaa), Esc ja Enter ovat kiinteitä.
+Space, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Välilyönti, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter ja Ctrl+C/X/V
 Spectrogram	Spektrogrammi
 Spectrogram settings	Spektrogrammin asetukset
 Spectrogram — {name}	Spektrogrammi — {name}
@@ -468,7 +468,7 @@ Zoom in (scroll; right-drag to move along)	Lähennä (vieritys; oikealla vetäen
 Zoom out	Loitonna
 a GPU library was missing from the download	latauksesta puuttui GPU-kirjasto
 add an AcoustID key in Settings	lisää AcoustID-avain Asetuksiin
-after Local AI → Find Beats	Paikallinen tekoäly → Etsi iskut -toiminnon jälkeen
+after Local AI » Find Beats	Paikallinen tekoäly » Etsi iskut -toiminnon jälkeen
 after loading	latauksen jälkeen
 all {n} tracks in this folder	kaikki tämän kansion {n} kappaletta
 already normal	jo normaali
@@ -476,14 +476,14 @@ another AI tool is running	toinen tekoälytyökalu on käynnissä
 as it is	ennallaan
 can't make a folder next to the track ({e})	kappaleen viereen ei voi luoda kansiota ({e})
 can't save a copy next to the original ({e})	alkuperäisen viereen ei voi tallentaa kopiota ({e})
-choose at least one stem to write (AI Models → Settings)	valitse vähintään yksi kirjoitettava raita (Tekoälymallit → Asetukset)
+choose at least one stem to write (AI Models » Settings)	valitse vähintään yksi kirjoitettava raita (Tekoälymallit » Asetukset)
 close the tag editor first	sulje ensin tunnistemuokkain
 hop {hop} for this length	hyppy {hop} tälle pituudelle
 line {line}: {key}="{v}": invalid value	rivi {line}: {key}="{v}": virheellinen arvo
 measuring…	mitataan…
 mode="{other}": invalid value	mode="{other}": virheellinen arvo
-needs a model: Local AI → AI Models…	tarvitaan malli: Paikallinen tekoäly → Tekoälymallit…
-needs the AI runtime: Local AI → Download AI Runtime…	tarvitaan tekoälyn ajoympäristö: Paikallinen tekoäly → Lataa tekoälyn ajoympäristö…
+needs a model: Local AI » AI Models…	tarvitaan malli: Paikallinen tekoäly » Tekoälymallit…
+needs the AI runtime: Local AI » Download AI Runtime…	tarvitaan tekoälyn ajoympäristö: Paikallinen tekoäly » Lataa tekoälyn ajoympäristö…
 new image	uusi kuva
 no audio track	ei ääniraitaa
 no channels	ei kanavia
@@ -546,6 +546,6 @@ writing the tags would change the audio, so nothing was written	tunnisteiden kir
 {task} (selection)	{task} (valinta)
 {what} installed.	{what} asennettu.
 {what}: the download stopped.	{what}: lataus pysähtyi.
-→ {n}	→ {n}
+» {n}	» {n}
 −14 streaming, −23 TV	−14 suoratoisto, −23 TV
 −60 silence, −40 hiss	−60 hiljaisuus, −40 suhina

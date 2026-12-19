@@ -360,8 +360,8 @@ Silence	Σιωπή
 Silent pieces are left out, so nothing is made up there	Τα σιωπηλά σημεία παραλείπονται, οπότε εκεί δεν επινοείται τίποτα
 Skip quieter than	Παράλειψη αν πιο σιγανό από
 Small: about 6 MB for a 4-minute stem	Μικρό: περίπου 6 MB για ένα κανάλι 4 λεπτών
-Space, ←, →, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Space, ←, →, Page Up, Page Down, L (Επανάληψη επιλογής), Esc και Enter είναι σταθερά.
-Space, ←, →, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Space, ←, →, Page Up, Page Down, L, Esc, Enter και Ctrl+C/X/V
+Space, ⏴, ⏵, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Space, ⏴, ⏵, Page Up, Page Down, L (Επανάληψη επιλογής), Esc και Enter είναι σταθερά.
+Space, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Space, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter και Ctrl+C/X/V
 Spectrogram	Φασματογράφημα
 Spectrogram settings	Ρυθμίσεις φασματογραφήματος
 Spectrogram — {name}	Φασματογράφημα — {name}
@@ -468,7 +468,7 @@ Zoom in (scroll; right-drag to move along)	Μεγέθυνση (κύλιση· σ
 Zoom out	Σμίκρυνση
 a GPU library was missing from the download	έλειπε μια βιβλιοθήκη GPU από τη λήψη
 add an AcoustID key in Settings	προσθέστε ένα κλειδί AcoustID στις Ρυθμίσεις
-after Local AI → Find Beats	μετά την Τοπική ΤΝ → Εύρεση χτύπων
+after Local AI » Find Beats	μετά την Τοπική ΤΝ » Εύρεση χτύπων
 after loading	μετά τη φόρτωση
 all {n} tracks in this folder	και τα {n} κομμάτια αυτού του φακέλου
 already normal	ήδη κανονικό
@@ -476,14 +476,14 @@ another AI tool is running	εκτελείται άλλο εργαλείο ΤΝ
 as it is	ως έχει
 can't make a folder next to the track ({e})	δεν είναι δυνατή η δημιουργία φακέλου δίπλα στο κομμάτι ({e})
 can't save a copy next to the original ({e})	δεν είναι δυνατή η αποθήκευση αντιγράφου δίπλα στο αρχικό ({e})
-choose at least one stem to write (AI Models → Settings)	επιλέξτε τουλάχιστον ένα κανάλι για εγγραφή (Μοντέλα ΤΝ → Ρυθμίσεις)
+choose at least one stem to write (AI Models » Settings)	επιλέξτε τουλάχιστον ένα κανάλι για εγγραφή (Μοντέλα ΤΝ » Ρυθμίσεις)
 close the tag editor first	κλείστε πρώτα τον επεξεργαστή ετικετών
 hop {hop} for this length	βήμα {hop} για αυτή τη διάρκεια
 line {line}: {key}="{v}": invalid value	γραμμή {line}: {key}="{v}": μη έγκυρη τιμή
 measuring…	μέτρηση…
 mode="{other}": invalid value	mode="{other}": μη έγκυρη τιμή
-needs a model: Local AI → AI Models…	χρειάζεται μοντέλο: Τοπική ΤΝ → Μοντέλα ΤΝ…
-needs the AI runtime: Local AI → Download AI Runtime…	χρειάζεται το περιβάλλον εκτέλεσης ΤΝ: Τοπική ΤΝ → Λήψη περιβάλλοντος εκτέλεσης ΤΝ…
+needs a model: Local AI » AI Models…	χρειάζεται μοντέλο: Τοπική ΤΝ » Μοντέλα ΤΝ…
+needs the AI runtime: Local AI » Download AI Runtime…	χρειάζεται το περιβάλλον εκτέλεσης ΤΝ: Τοπική ΤΝ » Λήψη περιβάλλοντος εκτέλεσης ΤΝ…
 new image	νέα εικόνα
 no audio track	κανένα κανάλι ήχου
 no channels	κανένα κανάλι
@@ -546,6 +546,6 @@ writing the tags would change the audio, so nothing was written	η εγγραφ�
 {task} (selection)	{task} (επιλογή)
 {what} installed.	Εγκαταστάθηκε: {what}.
 {what}: the download stopped.	{what}: η λήψη σταμάτησε.
-→ {n}	→ {n}
+» {n}	» {n}
 −14 streaming, −23 TV	−14 streaming, −23 τηλεόραση
 −60 silence, −40 hiss	−60 σιωπή, −40 σφύριγμα

@@ -360,8 +360,8 @@ Silence	Тишина
 Silent pieces are left out, so nothing is made up there	Тихие места пропускаются, так что там ничего не придумывается
 Skip quieter than	Пропускать тише
 Small: about 6 MB for a 4-minute stem	Малый: около 6 МБ на 4-минутную дорожку
-Space, ←, →, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Пробел, ←, →, Page Up, Page Down, L (Повтор выделения), Esc и Enter закреплены.
-Space, ←, →, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Пробел, ←, →, Page Up, Page Down, L, Esc, Enter и Ctrl+C/X/V
+Space, ⏴, ⏵, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Пробел, ⏴, ⏵, Page Up, Page Down, L (Повтор выделения), Esc и Enter закреплены.
+Space, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Пробел, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter и Ctrl+C/X/V
 Spectrogram	Спектрограмма
 Spectrogram settings	Настройки спектрограммы
 Spectrogram — {name}	Спектрограмма — {name}
@@ -468,7 +468,7 @@ Zoom in (scroll; right-drag to move along)	Приблизить (прокрут�
 Zoom out	Отдалить
 a GPU library was missing from the download	в скачанных файлах не хватало библиотеки GPU
 add an AcoustID key in Settings	добавьте ключ AcoustID в Настройках
-after Local AI → Find Beats	после Локальный ИИ → Найти доли
+after Local AI » Find Beats	после Локальный ИИ » Найти доли
 after loading	после загрузки
 all {n} tracks in this folder	все треки в этой папке ({n})
 already normal	уже обычная
@@ -476,14 +476,14 @@ another AI tool is running	работает другой инструмент И
 as it is	как есть
 can't make a folder next to the track ({e})	не удаётся создать папку рядом с треком ({e})
 can't save a copy next to the original ({e})	не удаётся сохранить копию рядом с оригиналом ({e})
-choose at least one stem to write (AI Models → Settings)	выберите хотя бы одну дорожку для записи (Модели ИИ → Настройки)
+choose at least one stem to write (AI Models » Settings)	выберите хотя бы одну дорожку для записи (Модели ИИ » Настройки)
 close the tag editor first	сначала закройте редактор тегов
 hop {hop} for this length	шаг {hop} для такой длины
 line {line}: {key}="{v}": invalid value	строка {line}: {key}="{v}": недопустимое значение
 measuring…	измерение…
 mode="{other}": invalid value	mode="{other}": недопустимое значение
-needs a model: Local AI → AI Models…	нужна модель: Локальный ИИ → Модели ИИ…
-needs the AI runtime: Local AI → Download AI Runtime…	нужна среда ИИ: Локальный ИИ → Скачать среду ИИ…
+needs a model: Local AI » AI Models…	нужна модель: Локальный ИИ » Модели ИИ…
+needs the AI runtime: Local AI » Download AI Runtime…	нужна среда ИИ: Локальный ИИ » Скачать среду ИИ…
 new image	новое изображение
 no audio track	нет звуковой дорожки
 no channels	нет каналов
@@ -546,6 +546,6 @@ writing the tags would change the audio, so nothing was written	запись т�
 {task} (selection)	{task} (выделение)
 {what} installed.	Установлено: {what}.
 {what}: the download stopped.	{what}: загрузка остановлена.
-→ {n}	→ {n}
+» {n}	» {n}
 −14 streaming, −23 TV	−14 стриминг, −23 ТВ
 −60 silence, −40 hiss	−60 тишина, −40 шипение

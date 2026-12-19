@@ -360,8 +360,8 @@ Silence	Silenci
 Silent pieces are left out, so nothing is made up there	Els trossos en silenci s'ometen, així que allà no s'inventa res
 Skip quieter than	Omet el que sigui més fluix que
 Small: about 6 MB for a 4-minute stem	Petit: uns 6 MB per pista separada de 4 minuts
-Space, ←, →, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Espai, ←, →, Re Pàg, Av Pàg, L (Repeteix la selecció), Esc i Retorn són fixes.
-Space, ←, →, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Espai, ←, →, Re Pàg, Av Pàg, L, Esc, Retorn i Ctrl+C/X/V
+Space, ⏴, ⏵, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Espai, ⏴, ⏵, Re Pàg, Av Pàg, L (Repeteix la selecció), Esc i Retorn són fixes.
+Space, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Espai, ⏴, ⏵, Re Pàg, Av Pàg, L, Esc, Retorn i Ctrl+C/X/V
 Spectrogram	Espectrograma
 Spectrogram settings	Configuració de l'espectrograma
 Spectrogram — {name}	Espectrograma — {name}
@@ -468,7 +468,7 @@ Zoom in (scroll; right-drag to move along)	Amplia (desplaçament; arrossegueu am
 Zoom out	Redueix
 a GPU library was missing from the download	faltava una biblioteca de GPU a la baixada
 add an AcoustID key in Settings	afegiu una clau d'AcoustID a la Configuració
-after Local AI → Find Beats	després d'IA local → Troba les pulsacions
+after Local AI » Find Beats	després d'IA local » Troba les pulsacions
 after loading	després de carregar
 all {n} tracks in this folder	les {n} pistes d'aquesta carpeta
 already normal	ja és normal
@@ -476,14 +476,14 @@ another AI tool is running	s'està executant una altra eina d'IA
 as it is	tal com és
 can't make a folder next to the track ({e})	no es pot crear una carpeta al costat de la pista ({e})
 can't save a copy next to the original ({e})	no es pot desar una còpia al costat de l'original ({e})
-choose at least one stem to write (AI Models → Settings)	trieu almenys una pista per escriure (Models d'IA → Configuració)
+choose at least one stem to write (AI Models » Settings)	trieu almenys una pista per escriure (Models d'IA » Configuració)
 close the tag editor first	tanqueu primer l'editor d'etiquetes
 hop {hop} for this length	salt de {hop} per a aquesta durada
 line {line}: {key}="{v}": invalid value	línia {line}: {key}="{v}": valor no vàlid
 measuring…	mesurant…
 mode="{other}": invalid value	mode="{other}": valor no vàlid
-needs a model: Local AI → AI Models…	cal un model: IA local → Models d'IA…
-needs the AI runtime: Local AI → Download AI Runtime…	cal l'entorn d'execució d'IA: IA local → Baixa l'entorn d'execució d'IA…
+needs a model: Local AI » AI Models…	cal un model: IA local » Models d'IA…
+needs the AI runtime: Local AI » Download AI Runtime…	cal l'entorn d'execució d'IA: IA local » Baixa l'entorn d'execució d'IA…
 new image	imatge nova
 no audio track	no hi ha pista d'àudio
 no channels	sense canals
@@ -546,6 +546,6 @@ writing the tags would change the audio, so nothing was written	escriure les eti
 {task} (selection)	{task} (selecció)
 {what} installed.	{what} instal·lat.
 {what}: the download stopped.	{what}: la baixada s'ha aturat.
-→ {n}	→ {n}
+» {n}	» {n}
 −14 streaming, −23 TV	−14 streaming, −23 TV
 −60 silence, −40 hiss	−60 silenci, −40 xiuxiueig

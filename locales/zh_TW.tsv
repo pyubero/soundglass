@@ -360,8 +360,8 @@ Silence	靜音
 Silent pieces are left out, so nothing is made up there	靜音片段會被略過，所以那裡不會憑空產生內容
 Skip quieter than	略過低於此音量的
 Small: about 6 MB for a 4-minute stem	小：4 分鐘的音軌約 6 MB
-Space, ←, →, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	空白鍵、←、→、Page Up、Page Down、L（循環選取範圍）、Esc 和 Enter 是固定的。
-Space, ←, →, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	空白鍵、←、→、Page Up、Page Down、L、Esc、Enter 和 Ctrl+C/X/V
+Space, ⏴, ⏵, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	空白鍵、⏴、⏵、Page Up、Page Down、L（循環選取範圍）、Esc 和 Enter 是固定的。
+Space, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	空白鍵、⏴、⏵、Page Up、Page Down、L、Esc、Enter 和 Ctrl+C/X/V
 Spectrogram	頻譜圖
 Spectrogram settings	頻譜圖設定
 Spectrogram — {name}	頻譜圖 — {name}
@@ -468,7 +468,7 @@ Zoom in (scroll; right-drag to move along)	放大（捲動；右鍵拖曳移動�
 Zoom out	縮小
 a GPU library was missing from the download	下載內容缺少一個 GPU 程式庫
 add an AcoustID key in Settings	請在設定中新增 AcoustID 金鑰
-after Local AI → Find Beats	在「本機 AI → 尋找拍點」之後
+after Local AI » Find Beats	在「本機 AI » 尋找拍點」之後
 after loading	載入後
 all {n} tracks in this folder	此資料夾中的全部 {n} 首曲目
 already normal	已是正常
@@ -476,14 +476,14 @@ another AI tool is running	另一個 AI 工具正在執行
 as it is	維持不變
 can't make a folder next to the track ({e})	無法在曲目旁建立資料夾 ({e})
 can't save a copy next to the original ({e})	無法在原始檔案旁儲存副本 ({e})
-choose at least one stem to write (AI Models → Settings)	請至少選擇一個要寫入的音軌（AI 模型 → 設定）
+choose at least one stem to write (AI Models » Settings)	請至少選擇一個要寫入的音軌（AI 模型 » 設定）
 close the tag editor first	請先關閉標籤編輯器
 hop {hop} for this length	此長度的跳距為 {hop}
 line {line}: {key}="{v}": invalid value	第 {line} 行: {key}="{v}": 無效的值
 measuring…	測量中…
 mode="{other}": invalid value	mode="{other}": 無效的值
-needs a model: Local AI → AI Models…	需要模型：本機 AI → AI 模型…
-needs the AI runtime: Local AI → Download AI Runtime…	需要 AI 執行環境：本機 AI → 下載 AI 執行環境…
+needs a model: Local AI » AI Models…	需要模型：本機 AI » AI 模型…
+needs the AI runtime: Local AI » Download AI Runtime…	需要 AI 執行環境：本機 AI » 下載 AI 執行環境…
 new image	新圖片
 no audio track	沒有音軌
 no channels	沒有聲道
@@ -546,6 +546,6 @@ writing the tags would change the audio, so nothing was written	寫入標籤會�
 {task} (selection)	{task}（選取範圍）
 {what} installed.	已安裝 {what}。
 {what}: the download stopped.	{what}：下載已停止。
-→ {n}	→ {n}
+» {n}	» {n}
 −14 streaming, −23 TV	−14 串流，−23 電視
 −60 silence, −40 hiss	−60 靜音，−40 嘶聲

@@ -150,7 +150,7 @@ pub fn shortcuts(changes: &[(String, Option<KeyboardShortcut>)]) -> Vec<(Keyboar
 /// Why `sc` can't be given to `command`: it's fixed, or the name of the command that has it.
 pub fn taken(keys: &[(KeyboardShortcut, Command)], sc: KeyboardShortcut, command: Command) -> Option<String> {
     if FIXED.contains(&sc) {
-        return Some(tr("Space, ←, →, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V").into());
+        return Some(tr("Space, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V").into());
     }
     let (_, other) = keys.iter().find(|(k, c)| *k == sc && *c != command)?;
     Some(bindable_menus().into_iter().flat_map(|(_, items)| items).find(|(c, _)| c == other).map_or_else(|| id(*other), |(_, name)| name))

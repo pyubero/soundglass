@@ -360,8 +360,8 @@ Silence	Im lặng
 Silent pieces are left out, so nothing is made up there	Các đoạn im lặng bị bỏ qua, nên không có gì được bịa ra ở đó
 Skip quieter than	Bỏ qua nếu nhỏ hơn
 Small: about 6 MB for a 4-minute stem	Nhỏ: khoảng 6 MB cho một stem dài 4 phút
-Space, ←, →, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Space, ←, →, Page Up, Page Down, L (Lặp vùng chọn), Esc và Enter là cố định.
-Space, ←, →, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Space, ←, →, Page Up, Page Down, L, Esc, Enter và Ctrl+C/X/V
+Space, ⏴, ⏵, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Space, ⏴, ⏵, Page Up, Page Down, L (Lặp vùng chọn), Esc và Enter là cố định.
+Space, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Space, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter và Ctrl+C/X/V
 Spectrogram	Phổ đồ
 Spectrogram settings	Cài đặt phổ đồ
 Spectrogram — {name}	Phổ đồ — {name}
@@ -468,7 +468,7 @@ Zoom in (scroll; right-drag to move along)	Phóng to (cuộn; kéo chuột phả
 Zoom out	Thu nhỏ
 a GPU library was missing from the download	thiếu một thư viện GPU trong bản tải
 add an AcoustID key in Settings	hãy thêm khóa AcoustID trong Cài đặt
-after Local AI → Find Beats	sau AI cục bộ → Tìm phách
+after Local AI » Find Beats	sau AI cục bộ » Tìm phách
 after loading	sau khi tải
 all {n} tracks in this folder	tất cả {n} bản nhạc trong thư mục này
 already normal	đã bình thường
@@ -476,14 +476,14 @@ another AI tool is running	một công cụ AI khác đang chạy
 as it is	giữ nguyên
 can't make a folder next to the track ({e})	không tạo được thư mục cạnh bản nhạc ({e})
 can't save a copy next to the original ({e})	không lưu được bản sao cạnh tệp gốc ({e})
-choose at least one stem to write (AI Models → Settings)	hãy chọn ít nhất một stem để ghi (Mô hình AI → Cài đặt)
+choose at least one stem to write (AI Models » Settings)	hãy chọn ít nhất một stem để ghi (Mô hình AI » Cài đặt)
 close the tag editor first	hãy đóng trình sửa thẻ trước
 hop {hop} for this length	bước nhảy {hop} cho độ dài này
 line {line}: {key}="{v}": invalid value	dòng {line}: {key}="{v}": giá trị không hợp lệ
 measuring…	đang đo…
 mode="{other}": invalid value	mode="{other}": giá trị không hợp lệ
-needs a model: Local AI → AI Models…	cần một mô hình: AI cục bộ → Mô hình AI…
-needs the AI runtime: Local AI → Download AI Runtime…	cần bộ chạy AI: AI cục bộ → Tải bộ chạy AI…
+needs a model: Local AI » AI Models…	cần một mô hình: AI cục bộ » Mô hình AI…
+needs the AI runtime: Local AI » Download AI Runtime…	cần bộ chạy AI: AI cục bộ » Tải bộ chạy AI…
 new image	ảnh mới
 no audio track	không có rãnh âm thanh
 no channels	không có kênh
@@ -546,6 +546,6 @@ writing the tags would change the audio, so nothing was written	ghi thẻ sẽ l
 {task} (selection)	{task} (vùng chọn)
 {what} installed.	Đã cài {what}.
 {what}: the download stopped.	{what}: tải xuống đã dừng.
-→ {n}	→ {n}
+» {n}	» {n}
 −14 streaming, −23 TV	−14 phát trực tuyến, −23 TV
 −60 silence, −40 hiss	−60 im lặng, −40 tiếng xì

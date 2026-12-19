@@ -360,8 +360,8 @@ Silence	Sessizlik
 Silent pieces are left out, so nothing is made up there	Sessiz bölümler atlanır, böylece orada hiçbir şey uydurulmaz
 Skip quieter than	Bundan kısık olanı atla
 Small: about 6 MB for a 4-minute stem	Küçük: 4 dakikalık bir kanal için yaklaşık 6 MB
-Space, ←, →, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Boşluk, ←, →, Page Up, Page Down, L (Seçimi döngüye al), Esc ve Enter sabittir.
-Space, ←, →, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Boşluk, ←, →, Page Up, Page Down, L, Esc, Enter ve Ctrl+C/X/V
+Space, ⏴, ⏵, Page Up, Page Down, L (Loop selection), Esc and Enter are fixed.	Boşluk, ⏴, ⏵, Page Up, Page Down, L (Seçimi döngüye al), Esc ve Enter sabittir.
+Space, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter and Ctrl+C/X/V	Boşluk, ⏴, ⏵, Page Up, Page Down, L, Esc, Enter ve Ctrl+C/X/V
 Spectrogram	Spektrogram
 Spectrogram settings	Spektrogram ayarları
 Spectrogram — {name}	Spektrogram — {name}
@@ -468,7 +468,7 @@ Zoom in (scroll; right-drag to move along)	Yakınlaştır (kaydırma; gezinmek i
 Zoom out	Uzaklaştır
 a GPU library was missing from the download	indirilen dosyalarda bir GPU kitaplığı eksikti
 add an AcoustID key in Settings	Ayarlar'a bir AcoustID anahtarı ekleyin
-after Local AI → Find Beats	Yerel Yapay Zekâ → Vuruşları Bul sonrasında
+after Local AI » Find Beats	Yerel Yapay Zekâ » Vuruşları Bul sonrasında
 after loading	yüklendikten sonra
 all {n} tracks in this folder	bu klasördeki tüm {n} parça
 already normal	zaten normal
@@ -476,14 +476,14 @@ another AI tool is running	başka bir yapay zekâ aracı çalışıyor
 as it is	olduğu gibi
 can't make a folder next to the track ({e})	parçanın yanında klasör oluşturulamıyor ({e})
 can't save a copy next to the original ({e})	özgün dosyanın yanına kopya kaydedilemiyor ({e})
-choose at least one stem to write (AI Models → Settings)	yazılacak en az bir kanal seçin (Yapay Zekâ Modelleri → Ayarlar)
+choose at least one stem to write (AI Models » Settings)	yazılacak en az bir kanal seçin (Yapay Zekâ Modelleri » Ayarlar)
 close the tag editor first	önce etiket düzenleyicisini kapatın
 hop {hop} for this length	bu uzunluk için adım {hop}
 line {line}: {key}="{v}": invalid value	satır {line}: {key}="{v}": geçersiz değer
 measuring…	ölçülüyor…
 mode="{other}": invalid value	mode="{other}": geçersiz değer
-needs a model: Local AI → AI Models…	bir model gerekiyor: Yerel Yapay Zekâ → Yapay Zekâ Modelleri…
-needs the AI runtime: Local AI → Download AI Runtime…	yapay zekâ çalışma ortamı gerekiyor: Yerel Yapay Zekâ → Yapay Zekâ Çalışma Ortamını İndir…
+needs a model: Local AI » AI Models…	bir model gerekiyor: Yerel Yapay Zekâ » Yapay Zekâ Modelleri…
+needs the AI runtime: Local AI » Download AI Runtime…	yapay zekâ çalışma ortamı gerekiyor: Yerel Yapay Zekâ » Yapay Zekâ Çalışma Ortamını İndir…
 new image	yeni görüntü
 no audio track	ses parçası yok
 no channels	kanal yok
@@ -546,6 +546,6 @@ writing the tags would change the audio, so nothing was written	etiketleri yazma
 {task} (selection)	{task} (seçim)
 {what} installed.	{what} kuruldu.
 {what}: the download stopped.	{what}: indirme durdu.
-→ {n}	→ {n}
+» {n}	» {n}
 −14 streaming, −23 TV	−14 akış, −23 TV
 −60 silence, −40 hiss	−60 sessizlik, −40 hışırtı

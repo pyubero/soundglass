@@ -20,6 +20,10 @@ versions follow [Semantic Versioning](https://semver.org/).
 ### Fixed
 
 - Short gaps in the sound during the first seconds of a file, while the rest of it was decoding.
+- Buttons and columns line up: the volume button sits level with play/pause, and the columns of Track
+  Info, Keyboard Shortcuts and AI Models start at the same place in every section.
+- Arrows in a few messages and in the Keyboard Shortcuts hint showed as empty boxes when the system
+  had no CJK font: menu paths now read "Local AI » Find Beats", and the arrow keys show as ⏴ ⏵.
 
 ## [1.0.0] - 2026-11-15
 
