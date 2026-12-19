@@ -6,6 +6,8 @@ versions follow [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-19
+
 ### Added
 
 - After Fill Metadata From → MusicBrainz, soundglass offers to contribute the track's fingerprint to
@@ -109,6 +111,7 @@ The first release: a small, fast music player and quick editor for Linux and Win
 - A `.deb` for Ubuntu 22.04, Debian 12 or newer (64-bit), and a `.msi` installer for Windows 10
   and 11 (64-bit).
 
-[Unreleased]: https://github.com/pyubero/soundglass/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/pyubero/soundglass/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/pyubero/soundglass/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/pyubero/soundglass/compare/v0.1.0...v1.0.0
 [0.1.0]: https://github.com/pyubero/soundglass/releases/tag/v0.1.0

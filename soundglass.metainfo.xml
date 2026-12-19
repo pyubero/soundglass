@@ -26,6 +26,11 @@
     <binary>soundglass</binary>
   </provides>
   <releases>
+    <release version="1.1.0" date="2026-12-19">
+      <description>
+        <p>27 more languages, a local log for bug reports, contributing fingerprints to AcoustID, and a fix for short sound gaps while a file decodes.</p>
+      </description>
+    </release>
     <release version="1.0.0" date="2026-11-15">
       <description>
         <p>The player is complete: MIDI files play with a built-in piano, media keys work from any window, and several fixes for covers, effects and saving.</p>
